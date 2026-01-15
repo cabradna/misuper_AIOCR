@@ -1,0 +1,20 @@
+{
+  "model": "llama32-1b",
+  "quality_score": 0.0,
+  "vs_gemini_delta": -100.0,
+  "vram_idle_mb": 10948,
+  "vram_peak_mb": 10948,
+  "throughput_tok_s": 130.64705035570125,
+  "avg_latency_ms": 15308.420623005077,
+  "tokens_in": 4843,
+  "tokens_out": 2000,
+  "documents_tested": 1,
+  "fields_correct": 0,
+  "fields_total": 18,
+  "errors": [],
+  "timestamp": "2026-01-05T21:33:50.653789",
+  "injection_fill_rate": 0,
+  "injection_filled": 0,
+  "injection_total": 0,
+  "recommendation": "Not Recommended"
+}

@@ -1,0 +1,26 @@
+# SAT-Style Disambiguation Prompt Template
+# Uses reading comprehension format to resolve conflicting field values
+# Decision: 2026-01-07 - Wording "más precisa y completa" guides LLM to prefer complete answers
+
+prompt: |
+  Lee el siguiente documento y responde la pregunta.
+
+  DOCUMENTO:
+  $document_text
+
+  PREGUNTA:
+  ¿Cuál de las siguientes opciones representa de manera **más precisa y completa** el valor del campo "$field_name"?
+
+  Descripción del campo: $field_description
+
+  OPCIONES:
+  $options_formatted
+
+  INSTRUCCIONES:
+  - Lee el documento cuidadosamente
+  - Selecciona la opción que mejor representa el valor del campo según el documento
+  - Si ninguna opción es correcta, selecciona "Ninguna de las anteriores"
+  - Indica tu nivel de confianza (0.0 = muy inseguro, 1.0 = completamente seguro)
+
+  Responde SOLO en formato JSON:
+  {"respuesta": "<letra>", "confianza": <0.0-1.0>}

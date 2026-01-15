@@ -1,0 +1,23 @@
+{
+  "model": "deepseek-r1-distill-1.5b",
+  "backend": "vllm",
+  "timestamp": "2026-01-06T18:45:56.362183",
+  "status": "parse_error",
+  "metrics": {
+    "fields_correct": 0,
+    "fields_total": 36,
+    "accuracy_pct": 0,
+    "fields_extracted": 0,
+    "hallucinations": 0,
+    "latency_ms": 29265,
+    "tokens_in": 5307,
+    "tokens_out": 2885
+  },
+  "gpu": {
+    "vram_before_mb": 11163,
+    "vram_after_mb": 11164
+  },
+  "error": "JSON parse error: Expecting value: line 401 column 10 (char 4974)",
+  "extraction_result": null,
+  "field_details": {}
+}

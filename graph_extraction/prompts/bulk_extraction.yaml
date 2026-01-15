@@ -1,0 +1,21 @@
+# Bulk Extraction Prompt Template
+# Simplified: 2026-01-14 (removed x-extraction noise)
+
+prompt: |-
+  Eres un especialista en extracción de documentos. Tu tarea es extraer valores específicos de este documento.
+
+  Lee el documento completo cuidadosamente.
+  Extrae únicamente los valores que coincidan con los campos solicitados.
+  Devuelve los valores exactamente como aparecen en el documento.
+  Para campos no encontrados, devuelve null.
+  No inventes ni inferir valores.
+
+  CAMPOS A EXTRAER:
+  $fields_text
+
+  DOCUMENTO:
+  ---
+  $document_text
+  ---
+
+  Devuelve un objeto JSON válido.

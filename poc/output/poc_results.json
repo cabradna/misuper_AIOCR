@@ -1,0 +1,20 @@
+{
+  "timestamp": "2025-12-19T16:04:10.612463",
+  "pdf_path": "/mnt/s/Snickers/OneDrive/Documentos/Professional/BDG/MiSuper/misuper_docs/LOI LT MASAGUA.pdf",
+  "template_path": "/mnt/s/Snickers/OneDrive/Documentos/Professional/BDG/MiSuper/poc/templates/minuta_template.yaml",
+  "schema_path": "/mnt/s/Snickers/OneDrive/Documentos/Professional/BDG/MiSuper/poc/schemas/minuta_schema.json",
+  "extraction": {
+    "status": "success",
+    "model": "gemini-3-pro-preview",
+    "fields_extracted": 54,
+    "output_file": "/mnt/s/Snickers/OneDrive/Documentos/Professional/BDG/MiSuper/poc/output/extracted_data.json"
+  },
+  "injection": {
+    "status": "success",
+    "placeholders_found": 54,
+    "placeholders_filled": 54,
+    "placeholders_missing": 0,
+    "missing_list": [],
+    "output_file": "/mnt/s/Snickers/OneDrive/Documentos/Professional/BDG/MiSuper/poc/output/filled_document.txt"
+  }
+}

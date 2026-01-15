@@ -1,0 +1,5 @@
+{
+  "model": "granite3-3b",
+  "error": "vLLM server did not start within 120s",
+  "timestamp": "2026-01-05T19:59:04.996583"
+}

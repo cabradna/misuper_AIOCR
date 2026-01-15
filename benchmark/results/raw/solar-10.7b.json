@@ -1,0 +1,5 @@
+{
+  "model": "solar-10.7b",
+  "error": "vLLM server did not start within 120s",
+  "timestamp": "2026-01-05T20:07:06.992435"
+}

@@ -1,0 +1,23 @@
+# Embedding extractor configuration
+# Phase 07: Semantic Field Mapping
+
+llm:
+  base_url: "http://localhost:8000/v1"
+  model: "qwen3-1.7b"
+  temperature: 0.0
+  max_tokens: 256
+
+embedding:
+  model: "jinaai/jina-embeddings-v2-base-es"
+  # Local inference - no API key needed
+
+retrieval:
+  max_attempts: 3  # Try top-1, top-2, top-3 before giving up
+
+paths:
+  schema: "../graph_extraction/schemas/minuta_schema.json"
+  document: "../misuper_docs/LOI_LT_MASAGUA.md"
+  ground_truth: "../misuper_docs/LOI_ground_truth.json"
+
+logging:
+  level: "INFO"  # Set to DEBUG for detailed retrieval logs

@@ -1,0 +1,30 @@
+# Graph Extraction Configuration
+# All tunable parameters in one place
+#
+# Override via environment variables with GRAPH_ prefix:
+#   GRAPH_LLM_TEMPERATURE=0.1
+#   GRAPH_N_SAMPLES=5
+
+# LLM settings for vLLM server
+llm:
+  base_url: "http://localhost:8000/v1"
+  model: "benchmark-model"  # Matches --served-model-name in vLLM
+  temperature: 0.0          # Deterministic for reproducibility
+  max_tokens: null          # null = let model decide (important for Qwen3 thinking tokens)
+
+# Multi-sample extraction settings
+extraction:
+  n_samples: 3  # Number of extraction passes for consensus
+
+# Layer 2 passage retrieval settings
+passage_retrieval:
+  cluster_threshold: 600   # chars - positions within this distance form same cluster
+  passage_window: 400      # chars on each side of cluster center (800 total)
+
+# Logging configuration
+logging:
+  level: "INFO"  # DEBUG for full prompts/responses, INFO for timing only
+
+# Checkpointing (for LangGraph state persistence)
+checkpointing:
+  backend: "memory"  # "memory" or "sqlite"

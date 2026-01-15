@@ -1,0 +1,31 @@
+{
+  "version": "2026-01-05",
+  "country": "Guatemala",
+  "currency_local": "GTQ",
+  "currency_usd": "USD",
+  "exchange_rate_gtq_per_usd": 7.70,
+  "electricity": {
+    "commercial_kwh_usd": 0.18,
+    "commercial_kwh_gtq": 1.39,
+    "notes": "Commercial rate; varies by provider and region"
+  },
+  "labor": {
+    "minimum_wage_monthly_gtq": 4252,
+    "minimum_wage_monthly_usd": 552,
+    "minimum_wage_hourly_usd": 3.45,
+    "notes": "2026 non-agricultural sector; includes bonus"
+  },
+  "installation_fee": {
+    "hours": 16,
+    "technicians": 2,
+    "wage_multiplier": 1.5,
+    "total_usd": 166,
+    "notes": "Basic installation; complex deployments may require more"
+  },
+  "manual_processing_comparison": {
+    "documents_per_hour_manual": 4,
+    "hourly_cost_usd": 3.45,
+    "cost_per_document_manual_usd": 0.86,
+    "notes": "Baseline for ROI calculations"
+  }
+}

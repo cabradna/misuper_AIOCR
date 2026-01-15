@@ -1,0 +1,191 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "EsquemaExtraccionMinuta",
+  "description": "Esquema para extraer datos de cartas de intención. 43 campos.",
+  "type": "object",
+
+  "properties": {
+    "fecha_documento": {
+      "type": "string",
+      "description": "Fecha en que se firma el documento, escrita en palabras"
+    },
+    "notario_nombre": {
+      "type": "string",
+      "description": "Nombre completo del notario que da fe del documento"
+    },
+    "arrendador_nombre": {
+      "type": "string",
+      "description": "Nombre completo de la persona que representa al arrendador"
+    },
+    "arrendador_edad": {
+      "type": "integer",
+      "description": "Edad en años del representante del ARRENDADOR (dueño del inmueble). NO del arrendatario."
+    },
+    "arrendador_estado_civil": {
+      "type": "string",
+      "description": "Estado civil del representante del ARRENDADOR (dueño del inmueble). NO del arrendatario."
+    },
+    "arrendador_nacionalidad": {
+      "type": "string",
+      "description": "Nacionalidad del representante del arrendador"
+    },
+    "arrendador_profesion": {
+      "type": "string",
+      "description": "Profesión u ocupación del representante del ARRENDADOR (dueño del inmueble). NO del arrendatario."
+    },
+    "arrendador_domicilio": {
+      "type": "string",
+      "description": "Lugar donde vive el representante del ARRENDADOR (dueño del inmueble). NO del arrendatario."
+    },
+    "arrendador_cui": {
+      "type": "string",
+      "description": "Código único de identificación del representante del ARRENDADOR (dueño del inmueble). NO del arrendatario."
+    },
+    "arrendador_cargo": {
+      "type": "string",
+      "description": "Cargo que ocupa el representante dentro de la empresa ARRENDADORA (dueña del inmueble)."
+    },
+    "arrendador_empresa": {
+      "type": "string",
+      "description": "Nombre de la empresa ARRENDADORA (dueña del inmueble), sin incluir tipo de sociedad. NO la arrendataria."
+    },
+    "notario_acta_fecha": {
+      "type": "string",
+      "description": "Fecha del acta notarial donde se nombró al representante del arrendador"
+    },
+    "notario_acta_nombre": {
+      "type": "string",
+      "description": "Nombre del notario que autorizó el acta de nombramiento"
+    },
+    "registro_mercantil_numero": {
+      "type": "integer",
+      "description": "Número de inscripción de la empresa en el Registro Mercantil"
+    },
+    "registro_mercantil_folio": {
+      "type": "integer",
+      "description": "Número de folio en el Registro Mercantil"
+    },
+    "registro_mercantil_libro": {
+      "type": "integer",
+      "description": "Número de libro en el Registro Mercantil"
+    },
+    "propiedad_numero": {
+      "type": "integer",
+      "description": "Número de finca en el Registro de la Propiedad"
+    },
+    "propiedad_folio": {
+      "type": "integer",
+      "description": "Número de FOLIO en el Registro de la Propiedad. NO el número de finca."
+    },
+    "propiedad_libro": {
+      "type": "integer",
+      "description": "Número de libro en el Registro de la Propiedad"
+    },
+    "propiedad_municipio": {
+      "type": "string",
+      "description": "Municipio donde está inscrita la propiedad. NO confundir con domicilio de personas."
+    },
+    "propiedad_departamento": {
+      "type": "string",
+      "description": "Departamento donde está ubicada la propiedad. NO confundir con domicilio de personas."
+    },
+    "propiedad_direccion": {
+      "type": "string",
+      "description": "Dirección exacta de la propiedad"
+    },
+    "centro_comercial_nombre": {
+      "type": "string",
+      "description": "Nombre del proyecto o centro comercial"
+    },
+    "centro_comercial_locales": {
+      "type": "integer",
+      "description": "Cantidad total de locales en todo el centro comercial, no el local que se arrienda"
+    },
+    "centro_comercial_estacionamientos": {
+      "type": "integer",
+      "description": "Cantidad total de estacionamientos en el centro comercial"
+    },
+    "centro_comercial_area_total": {
+      "type": "number",
+      "description": "Área total de construcción del centro comercial completo en metros cuadrados"
+    },
+    "local_area_m2": {
+      "type": "number",
+      "description": "Área del local que se va a arrendar en metros cuadrados"
+    },
+    "fecha_entrega": {
+      "type": "string",
+      "description": "Fecha en que se entregará el local al arrendatario"
+    },
+    "plazo_maximo_entrega_meses": {
+      "type": "integer",
+      "description": "Plazo máximo para entregar el local en meses"
+    },
+    "plazo_adaptacion_meses": {
+      "type": "integer",
+      "description": "Meses de gracia para montar el negocio antes de pagar renta"
+    },
+    "plazo_contrato_anos": {
+      "type": "integer",
+      "description": "Duración total del contrato de arrendamiento en años"
+    },
+    "plazo_forzoso_anos": {
+      "type": "integer",
+      "description": "Años mínimos obligatorios del contrato"
+    },
+    "porcentaje_locales_funcionamiento": {
+      "type": "integer",
+      "description": "Porcentaje de locales del centro que deben estar abiertos para que aplique la renta"
+    },
+    "renta_ano1_2_por_m2": {
+      "type": "number",
+      "description": "Renta mensual por metro cuadrado en dólares para los años uno y dos"
+    },
+    "renta_ano1_2_porcentaje": {
+      "type": "number",
+      "description": "Porcentaje sobre ventas que se paga como renta en los años uno y dos"
+    },
+    "renta_ano3_4_por_m2": {
+      "type": "number",
+      "description": "Renta mensual por metro cuadrado en dólares para los años tres y cuatro"
+    },
+    "renta_ano3_4_porcentaje": {
+      "type": "number",
+      "description": "Porcentaje sobre ventas que se paga como renta en los años tres y cuatro"
+    },
+    "incremento_inicio_ano": {
+      "type": "integer",
+      "description": "Año a partir del cual empieza a incrementarse la renta"
+    },
+    "incremento_indice": {
+      "type": "string",
+      "description": "Índice económico que se usa para calcular los incrementos de renta"
+    },
+    "incremento_fin_ano": {
+      "type": "integer",
+      "description": "Año en que dejan de aplicarse los incrementos de renta"
+    },
+    "exclusividad_lista": {
+      "type": "string",
+      "description": "Lista de giros de negocio que no pueden operar en el centro comercial"
+    },
+    "subarrendamiento_porcentaje": {
+      "type": "integer",
+      "description": "Porcentaje máximo del área del local que puede subarrendarse"
+    },
+    "licencia_area_minima": {
+      "type": "number",
+      "description": "Área mínima que requiere licencia ambiental en metros cuadrados"
+    }
+  },
+  "required": [
+    "fecha_documento",
+    "arrendador_nombre",
+    "arrendador_cui",
+    "arrendador_empresa",
+    "centro_comercial_nombre",
+    "local_area_m2",
+    "plazo_contrato_anos",
+    "renta_ano1_2_por_m2"
+  ]
+}

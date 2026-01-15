@@ -1,0 +1,41 @@
+# Field Extraction Prompt Template
+# For Layer 2: Single-field SAT reading comprehension style
+# Created: 2026-01-14
+# Pattern: One prompt per field, description as search context
+
+prompt: |-
+  # Comprensión de lectura
+
+  Lee el siguiente pasaje y responde la pregunta basándote únicamente en la información del texto.
+
+  ---
+
+  ## Pasaje
+
+  $document_text
+
+  ---
+
+  ## Pregunta
+
+  Según el texto, ¿cuál es **$description**?
+
+  ---
+
+  ## Formato de respuesta
+
+  Responde con JSON usando la clave `$field_name`.
+
+  **Ejemplos:**
+
+  Pregunta: ¿cuál es la edad en años del representante?
+  Texto: "...compareció el señor Juan Pérez, de cuarenta y siete años de edad..."
+  Respuesta: `{"representante_edad": 47}`
+
+  Pregunta: ¿cuál es el nombre del notario?
+  Texto: "...el inmueble ubicado en zona diez..."
+  Respuesta: `{"notario_nombre": null}`
+
+  ---
+
+  ## Tu respuesta

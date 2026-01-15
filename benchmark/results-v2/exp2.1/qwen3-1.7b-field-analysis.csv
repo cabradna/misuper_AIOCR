@@ -1,0 +1,44 @@
+field,outcome,bulk_value,passage_value,final_value,ground_truth,is_correct,previously_failing
+fecha_documento,BULK_ONLY,diez de septiembre de dos mil veinticinco,,diez de septiembre de dos mil veinticinco,diez de septiembre de dos mil veinticinco,True,False
+notario_nombre,BULK_ONLY,Andrés Melgar Guzmán,,Andrés Melgar Guzmán,Andrés Melgar Guzmán,True,False
+arrendador_nombre,BULK_ONLY,Oscar Leonidas Cabrera Escalante,,Oscar Leonidas Cabrera Escalante,Oscar Leonidas Cabrera Escalante,True,False
+arrendador_edad,BULK_ONLY,47,,47,47,True,False
+arrendador_estado_civil,BULK_ONLY,casado,,casado,casado,True,False
+arrendador_nacionalidad,BULK_ONLY,guatemalteco,,guatemalteco,guatemalteco,True,False
+arrendador_profesion,BULK_ONLY,comerciante,,comerciante,comerciante,True,False
+arrendador_domicilio,BULK_ONLY,"Municipio de Costa Cuca, departamento de Quetzaltenango",,"Municipio de Costa Cuca, departamento de Quetzaltenango","Municipio de Costa Cuca, departamento de Quetzaltenango",True,False
+arrendador_cui,BULK_ONLY,1985 52025 0922,,1985 52025 0922,1985 52025 0922,True,False
+arrendador_cargo,BULK_ONLY,ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL,,ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL,ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL,True,False
+arrendador_empresa,BULK_ONLY,"INMOBILIARIA MATER TERRA, SOCIEDAD ANONIMA",,"INMOBILIARIA MATER TERRA, SOCIEDAD ANONIMA",INMOBILIARIA MATER TERRA,True,False
+notario_acta_fecha,BOTH_ABSENT,,,,,True,False
+notario_acta_nombre,BOTH_ABSENT,,,,,True,False
+registro_mercantil_numero,BOTH_ABSENT,,,,,True,False
+registro_mercantil_folio,BOTH_ABSENT,,,,,True,False
+registro_mercantil_libro,BOTH_ABSENT,,,,,True,False
+propiedad_numero,BOTH_ABSENT,,,,3636,False,True
+propiedad_folio,BOTH_ABSENT,,,,35,False,True
+propiedad_libro,BOTH_ABSENT,,,,41,False,True
+propiedad_municipio,BOTH_ABSENT,,,,Escuintla,False,True
+propiedad_departamento,BOTH_ABSENT,,,,Escuintla,False,True
+propiedad_direccion,BOTH_ABSENT,,,,,True,False
+centro_comercial_nombre,BULK_ONLY,LA TORRE MASAGUA,,LA TORRE MASAGUA,LA TORRE MASAGUA,True,False
+centro_comercial_locales,BOTH_ABSENT,,,,,True,False
+centro_comercial_estacionamientos,BOTH_ABSENT,,,,,True,False
+centro_comercial_area_total,BOTH_ABSENT,,,,,True,False
+local_area_m2,BOTH_ABSENT,,,,1500.0,False,True
+fecha_entrega,BOTH_ABSENT,,,,,True,False
+plazo_maximo_entrega_meses,BOTH_ABSENT,,,,,True,False
+plazo_adaptacion_meses,BULK_ONLY,4,,4,4,True,False
+plazo_contrato_anos,BULK_ONLY,30,,30,30,True,False
+plazo_forzoso_anos,BULK_ONLY,5,,5,5,True,False
+porcentaje_locales_funcionamiento,BULK_ONLY,70,,70,70,True,False
+renta_ano1_2_por_m2,BULK_ONLY,5.0,,5.0,5.0,True,False
+renta_ano1_2_porcentaje,BULK_ONLY,2.5,,2.5,2.5,True,False
+renta_ano3_4_por_m2,BULK_ONLY,5.5,,5.5,5.5,True,False
+renta_ano3_4_porcentaje,BULK_ONLY,2.5,,2.5,2.5,True,False
+incremento_inicio_ano,BULK_ONLY,5,,5,5,True,False
+incremento_indice,BULK_ONLY,Consumer Price Index (CPI),,Consumer Price Index (CPI),"""Consumer Price Index"" (CPI) de Guatemala",False,True
+incremento_fin_ano,BULK_ONLY,15,,15,15,True,False
+exclusividad_lista,BOTH_ABSENT,,,,"Panaderías, carnicerías, Dely, abarrotes importados o de cualquier tipo, Frutas y Verduras y licorerías",False,True
+subarrendamiento_porcentaje,BULK_ONLY,20,,20,20,True,False
+licencia_area_minima,BOTH_ABSENT,,,,,True,False

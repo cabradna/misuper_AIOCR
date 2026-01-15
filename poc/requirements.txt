@@ -1,0 +1,17 @@
+google-genai>=1.51.0
+python-dotenv>=1.0.0
+pyyaml>=6.0
+
+# API
+fastapi>=0.109.0
+uvicorn>=0.27.0
+python-multipart>=0.0.6
+
+# LangGraph Reasoning Engine
+langgraph>=1.0.5
+langgraph-checkpoint>=3.0.1
+openai>=1.0.0
+pydantic-settings>=2.0.0
+
+# Testing
+requests>=2.31.0

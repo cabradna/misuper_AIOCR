@@ -1,0 +1,28 @@
+{
+  "model": "gemini-3-pro-preview",
+  "method": "pdfplumber text extraction",
+  "correct": 15,
+  "total": 18,
+  "accuracy": 83.33333333333334,
+  "extracted": {
+    "fecha_documento": "diez de septiembre de dos mil veinticinco",
+    "arrendador_nombre": "Oscar Leonidas Cabrera Escalante",
+    "arrendador_edad": "47",
+    "arrendador_estado_civil": "casado",
+    "arrendador_nacionalidad": "guatemalteco",
+    "arrendador_profesion": "comerciante",
+    "arrendador_domicilio": "Municipio de Costa Cuca; departamento de Quetzaltenango",
+    "arrendador_cui": "1985 52025 0922",
+    "arrendador_cargo": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+    "arrendador_empresa": "INMOBILIARIA MATER TERRA",
+    "centro_comercial_nombre": "LA TORRE MASAGUA",
+    "centro_comercial_locales": null,
+    "centro_comercial_estacionamientos": null,
+    "local_area_m2": "1500.00",
+    "plazo_contrato_anos": "30",
+    "plazo_forzoso_anos": "5",
+    "renta_ano1_2_por_m2": "5.00",
+    "porcentaje_locales_funcionamiento": "70"
+  },
+  "raw_response": "{\n  \"fecha_documento\": \"diez de septiembre de dos mil veinticinco\",\n  \"arrendador_nombre\": \"Oscar Leonidas Cabrera Escalante\",\n  \"arrendador_edad\": \"47\",\n  \"arrendador_estado_civil\": \"casado\",\n  \"arrendador_nacionalidad\": \"guatemalteco\",\n  \"arrendador_profesion\": \"comerciante\",\n  \"arrendador_domicilio\": \"Municipio de Costa Cuca; departamento de Quetzaltenango\",\n  \"arrendador_cui\": \"1985 52025 0922\",\n  \"arrendador_cargo\": \"ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL\",\n  \"arrendador_empresa\": \"INMOBILIARIA MATER TERRA\",\n  \"centro_comercial_nombre\": \"LA TORRE MASAGUA\",\n  \"centro_comercial_locales\": null,\n  \"centro_comercial_estacionamientos\": null,\n  \"local_area_m2\": \"1500.00\",\n  \"plazo_contrato_anos\": \"30\",\n  \"plazo_forzoso_anos\": \"5\",\n  \"renta_ano1_2_por_m2\": \"5.00\",\n  \"porcentaje_locales_funcionamiento\": \"70\"\n}"
+}

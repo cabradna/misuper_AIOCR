@@ -1,0 +1,193 @@
+[0;36m(APIServer pid=1289727)[0;0m INFO 01-06 19:01:53 [api_server.py:1351] vLLM API server version 0.13.0
+[0;36m(APIServer pid=1289727)[0;0m INFO 01-06 19:01:53 [utils.py:253] non-default args: {'model': 'Qwen/Qwen3-14B-AWQ', 'max_model_len': 8192, 'served_model_name': ['benchmark-model'], 'gpu_memory_utilization': 0.7}
+[0;36m(APIServer pid=1289727)[0;0m INFO 01-06 19:01:53 [model.py:514] Resolved architecture: Qwen3ForCausalLM
+[0;36m(APIServer pid=1289727)[0;0m INFO 01-06 19:01:53 [model.py:1661] Using max model len 8192
+[0;36m(APIServer pid=1289727)[0;0m INFO 01-06 19:01:54 [awq_marlin.py:162] The model is convertible to awq_marlin during runtime. Using awq_marlin kernel.
+[0;36m(APIServer pid=1289727)[0;0m INFO 01-06 19:01:54 [scheduler.py:230] Chunked prefill is enabled with max_num_batched_tokens=2048.
+[0;36m(APIServer pid=1289727)[0;0m Parse safetensors files:   0%|          | 0/2 [00:00<?, ?it/s]Parse safetensors files:  50%|█████     | 1/2 [00:00<00:00,  4.71it/s]Parse safetensors files: 100%|██████████| 2/2 [00:00<00:00,  9.29it/s]
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m INFO 01-06 19:02:01 [core.py:93] Initializing a V1 LLM engine (v0.13.0) with config: model='Qwen/Qwen3-14B-AWQ', speculative_config=None, tokenizer='Qwen/Qwen3-14B-AWQ', skip_tokenizer_init=False, tokenizer_mode=auto, revision=None, tokenizer_revision=None, trust_remote_code=False, dtype=torch.float16, max_seq_len=8192, download_dir=None, load_format=auto, tensor_parallel_size=1, pipeline_parallel_size=1, data_parallel_size=1, disable_custom_all_reduce=False, quantization=awq_marlin, enforce_eager=False, kv_cache_dtype=auto, device_config=cuda, structured_outputs_config=StructuredOutputsConfig(backend='auto', disable_fallback=False, disable_any_whitespace=False, disable_additional_properties=False, reasoning_parser='', reasoning_parser_plugin='', enable_in_reasoning=False), observability_config=ObservabilityConfig(show_hidden_metrics_for_version=None, otlp_traces_endpoint=None, collect_detailed_traces=None, kv_cache_metrics=False, kv_cache_metrics_sample=0.01, cudagraph_metrics=False, enable_layerwise_nvtx_tracing=False), seed=0, served_model_name=benchmark-model, enable_prefix_caching=True, enable_chunked_prefill=True, pooler_config=None, compilation_config={'level': None, 'mode': <CompilationMode.VLLM_COMPILE: 3>, 'debug_dump_path': None, 'cache_dir': '', 'compile_cache_save_format': 'binary', 'backend': 'inductor', 'custom_ops': ['none'], 'splitting_ops': ['vllm::unified_attention', 'vllm::unified_attention_with_output', 'vllm::unified_mla_attention', 'vllm::unified_mla_attention_with_output', 'vllm::mamba_mixer2', 'vllm::mamba_mixer', 'vllm::short_conv', 'vllm::linear_attention', 'vllm::plamo2_mamba_mixer', 'vllm::gdn_attention_core', 'vllm::kda_attention', 'vllm::sparse_attn_indexer'], 'compile_mm_encoder': False, 'compile_sizes': [], 'compile_ranges_split_points': [2048], 'inductor_compile_config': {'enable_auto_functionalized_v2': False, 'combo_kernels': True, 'benchmark_combo_kernel': True}, 'inductor_passes': {}, 'cudagraph_mode': <CUDAGraphMode.FULL_AND_PIECEWISE: (2, 1)>, 'cudagraph_num_of_warmups': 1, 'cudagraph_capture_sizes': [1, 2, 4, 8, 16, 24, 32, 40, 48, 56, 64, 72, 80, 88, 96, 104, 112, 120, 128, 136, 144, 152, 160, 168, 176, 184, 192, 200, 208, 216, 224, 232, 240, 248, 256, 272, 288, 304, 320, 336, 352, 368, 384, 400, 416, 432, 448, 464, 480, 496, 512], 'cudagraph_copy_inputs': False, 'cudagraph_specialize_lora': True, 'use_inductor_graph_partition': False, 'pass_config': {'fuse_norm_quant': False, 'fuse_act_quant': False, 'fuse_attn_quant': False, 'eliminate_noops': True, 'enable_sp': False, 'fuse_gemm_comms': False, 'fuse_allreduce_rms': False}, 'max_cudagraph_capture_size': 512, 'dynamic_shapes_config': {'type': <DynamicShapesType.BACKED: 'backed'>, 'evaluate_guards': False}, 'local_cache_dir': None}
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m INFO 01-06 19:02:02 [parallel_state.py:1203] world_size=1 rank=0 local_rank=0 distributed_init_method=tcp://192.168.1.179:51425 backend=nccl
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m INFO 01-06 19:02:02 [parallel_state.py:1411] rank 0 in world size 1 is assigned as DP rank 0, PP rank 0, PCP rank 0, TP rank 0, EP rank 0
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m INFO 01-06 19:02:02 [gpu_model_runner.py:3562] Starting to load model Qwen/Qwen3-14B-AWQ...
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m Exception in thread Thread-1 (_report_usage_worker):
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m Traceback (most recent call last):
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/usr/lib/python3.12/threading.py", line 1073, in _bootstrap_inner
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self.run()
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/usr/lib/python3.12/threading.py", line 1010, in run
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self._target(*self._args, **self._kwargs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/usage/usage_lib.py", line 174, in _report_usage_worker
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self._report_usage_once(model_architecture, usage_context, extra_kvs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/usage/usage_lib.py", line 259, in _report_usage_once
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self._send_to_server(data)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/usage/usage_lib.py", line 281, in _send_to_server
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     global_http_client.post(_USAGE_STATS_SERVER, json=data)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/requests/sessions.py", line 637, in post
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     return self.request("POST", url, data=data, json=json, **kwargs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/requests/sessions.py", line 589, in request
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     resp = self.send(prep, **send_kwargs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/requests/sessions.py", line 746, in send
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     r.content
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/requests/models.py", line 902, in content
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self._content = b"".join(self.iter_content(CONTENT_CHUNK_SIZE)) or b""
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m                     ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/requests/models.py", line 820, in generate
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     yield from self.raw.stream(chunk_size, decode_content=True)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1123, in stream
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     yield from self.read_chunked(amt, decode_content=decode_content)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/usr/lib/python3/dist-packages/urllib3/response.py", line 1271, in read_chunked
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     decoded = self._decode(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m               ^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/usr/lib/python3/dist-packages/urllib3/response.py", line 613, in _decode
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     data = self._decoder.decompress(data, max_length=max_length)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/usr/lib/python3/dist-packages/urllib3/response.py", line 267, in decompress
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     part = self._obj.decompress(data, max_length=max_length)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m TypeError: decompress() takes at most 1 argument (2 given)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m /home/snickers/.local/lib/python3.12/site-packages/tvm_ffi/_optional_torch_c_dlpack.py:174: UserWarning: Failed to JIT torch c dlpack extension, EnvTensorAllocator will not be enabled.
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m We recommend installing via `pip install torch-c-dlpack-ext`
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   warnings.warn(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m INFO 01-06 19:02:04 [cuda.py:351] Using FLASH_ATTN attention backend out of potential backends: ('FLASH_ATTN', 'FLASHINFER', 'TRITON_ATTN', 'FLEX_ATTENTION')
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [gpu_model_runner.py:3657] Failed to load model - not enough GPU memory. Try lowering --gpu-memory-utilization to free memory for weights, increasing --tensor-parallel-size, or using --quantization. See https://docs.vllm.ai/en/latest/configuration/conserving_memory/ for more tips. (original error: CUDA out of memory. Tried to allocate 1.45 GiB. GPU 0 has a total capacity of 11.57 GiB of which 1.50 GiB is free. Including non-PyTorch memory, this process has 8.25 GiB memory in use. Of the allocated memory 7.94 GiB is allocated by PyTorch, and 80.01 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables))
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866] EngineCore failed to start.
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866] Traceback (most recent call last):
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 857, in run_engine_core
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     engine_core = EngineCoreProc(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 637, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     super().__init__(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 102, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     self.model_executor = executor_class(vllm_config)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/executor/abstract.py", line 101, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     self._init_executor()
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/executor/uniproc_executor.py", line 48, in _init_executor
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     self.driver_worker.load_model()
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py", line 289, in load_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     self.model_runner.load_model(eep_scale_up=eep_scale_up)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py", line 3658, in load_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     raise e
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py", line 3581, in load_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     self.model = model_loader.load_model(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]                  ^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/model_loader/base_loader.py", line 49, in load_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     model = initialize_model(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]             ^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/model_loader/utils.py", line 48, in initialize_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     return model_class(vllm_config=vllm_config, prefix=prefix)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/models/qwen3.py", line 282, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     self.lm_head = ParallelLMHead(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]                    ^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py", line 523, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     super().__init__(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py", line 301, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     self.quant_method.create_weights(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py", line 46, in create_weights
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     torch.empty(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]   File "/home/snickers/.local/lib/python3.12/site-packages/torch/utils/_device.py", line 103, in __torch_function__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]     return func(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866]            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m ERROR 01-06 19:02:05 [core.py:866] torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.45 GiB. GPU 0 has a total capacity of 11.57 GiB of which 1.50 GiB is free. Including non-PyTorch memory, this process has 8.25 GiB memory in use. Of the allocated memory 7.94 GiB is allocated by PyTorch, and 80.01 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m Process EngineCore_DP0:
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m Traceback (most recent call last):
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/usr/lib/python3.12/multiprocessing/process.py", line 314, in _bootstrap
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self.run()
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/usr/lib/python3.12/multiprocessing/process.py", line 108, in run
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self._target(*self._args, **self._kwargs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 870, in run_engine_core
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     raise e
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 857, in run_engine_core
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     engine_core = EngineCoreProc(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m                   ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 637, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     super().__init__(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core.py", line 102, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self.model_executor = executor_class(vllm_config)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m                           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/executor/abstract.py", line 101, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self._init_executor()
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/executor/uniproc_executor.py", line 48, in _init_executor
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self.driver_worker.load_model()
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/worker/gpu_worker.py", line 289, in load_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self.model_runner.load_model(eep_scale_up=eep_scale_up)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py", line 3658, in load_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     raise e
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/worker/gpu_model_runner.py", line 3581, in load_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self.model = model_loader.load_model(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m                  ^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/model_loader/base_loader.py", line 49, in load_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     model = initialize_model(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m             ^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/model_loader/utils.py", line 48, in initialize_model
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     return model_class(vllm_config=vllm_config, prefix=prefix)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/models/qwen3.py", line 282, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self.lm_head = ParallelLMHead(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m                    ^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py", line 523, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     super().__init__(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py", line 301, in __init__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     self.quant_method.create_weights(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/model_executor/layers/vocab_parallel_embedding.py", line 46, in create_weights
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     torch.empty(
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/torch/utils/_device.py", line 103, in __torch_function__
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m     return func(*args, **kwargs)
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(EngineCore_DP0 pid=1289906)[0;0m torch.OutOfMemoryError: CUDA out of memory. Tried to allocate 1.45 GiB. GPU 0 has a total capacity of 11.57 GiB of which 1.50 GiB is free. Including non-PyTorch memory, this process has 8.25 GiB memory in use. Of the allocated memory 7.94 GiB is allocated by PyTorch, and 80.01 MiB is reserved by PyTorch but unallocated. If reserved but unallocated memory is large try setting PYTORCH_CUDA_ALLOC_CONF=expandable_segments:True to avoid fragmentation.  See documentation for Memory Management  (https://pytorch.org/docs/stable/notes/cuda.html#environment-variables)
+[rank0]:[W106 19:02:06.634994050 ProcessGroupNCCL.cpp:1524] Warning: WARNING: destroy_process_group() was not called before program exit, which can leak resources. For more info, please see https://pytorch.org/docs/stable/distributed.html#shutdown (function operator())
+[0;36m(APIServer pid=1289727)[0;0m Traceback (most recent call last):
+[0;36m(APIServer pid=1289727)[0;0m   File "<frozen runpy>", line 198, in _run_module_as_main
+[0;36m(APIServer pid=1289727)[0;0m   File "<frozen runpy>", line 88, in _run_code
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 1469, in <module>
+[0;36m(APIServer pid=1289727)[0;0m     uvloop.run(run_server(args))
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/uvloop/__init__.py", line 96, in run
+[0;36m(APIServer pid=1289727)[0;0m     return __asyncio.run(
+[0;36m(APIServer pid=1289727)[0;0m            ^^^^^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/usr/lib/python3.12/asyncio/runners.py", line 194, in run
+[0;36m(APIServer pid=1289727)[0;0m     return runner.run(main)
+[0;36m(APIServer pid=1289727)[0;0m            ^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/usr/lib/python3.12/asyncio/runners.py", line 118, in run
+[0;36m(APIServer pid=1289727)[0;0m     return self._loop.run_until_complete(task)
+[0;36m(APIServer pid=1289727)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "uvloop/loop.pyx", line 1518, in uvloop.loop.Loop.run_until_complete
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/uvloop/__init__.py", line 48, in wrapper
+[0;36m(APIServer pid=1289727)[0;0m     return await main
+[0;36m(APIServer pid=1289727)[0;0m            ^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 1398, in run_server
+[0;36m(APIServer pid=1289727)[0;0m     await run_server_worker(listen_address, sock, args, **uvicorn_kwargs)
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 1417, in run_server_worker
+[0;36m(APIServer pid=1289727)[0;0m     async with build_async_engine_client(
+[0;36m(APIServer pid=1289727)[0;0m   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+[0;36m(APIServer pid=1289727)[0;0m     return await anext(self.gen)
+[0;36m(APIServer pid=1289727)[0;0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 172, in build_async_engine_client
+[0;36m(APIServer pid=1289727)[0;0m     async with build_async_engine_client_from_engine_args(
+[0;36m(APIServer pid=1289727)[0;0m   File "/usr/lib/python3.12/contextlib.py", line 210, in __aenter__
+[0;36m(APIServer pid=1289727)[0;0m     return await anext(self.gen)
+[0;36m(APIServer pid=1289727)[0;0m            ^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/entrypoints/openai/api_server.py", line 213, in build_async_engine_client_from_engine_args
+[0;36m(APIServer pid=1289727)[0;0m     async_llm = AsyncLLM.from_vllm_config(
+[0;36m(APIServer pid=1289727)[0;0m                 ^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 215, in from_vllm_config
+[0;36m(APIServer pid=1289727)[0;0m     return cls(
+[0;36m(APIServer pid=1289727)[0;0m            ^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/async_llm.py", line 134, in __init__
+[0;36m(APIServer pid=1289727)[0;0m     self.engine_core = EngineCoreClient.make_async_mp_client(
+[0;36m(APIServer pid=1289727)[0;0m                        ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 121, in make_async_mp_client
+[0;36m(APIServer pid=1289727)[0;0m     return AsyncMPClient(*client_args)
+[0;36m(APIServer pid=1289727)[0;0m            ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 820, in __init__
+[0;36m(APIServer pid=1289727)[0;0m     super().__init__(
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/core_client.py", line 477, in __init__
+[0;36m(APIServer pid=1289727)[0;0m     with launch_core_engines(vllm_config, executor_class, log_stats) as (
+[0;36m(APIServer pid=1289727)[0;0m   File "/usr/lib/python3.12/contextlib.py", line 144, in __exit__
+[0;36m(APIServer pid=1289727)[0;0m     next(self.gen)
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 903, in launch_core_engines
+[0;36m(APIServer pid=1289727)[0;0m     wait_for_engine_startup(
+[0;36m(APIServer pid=1289727)[0;0m   File "/home/snickers/.local/lib/python3.12/site-packages/vllm/v1/engine/utils.py", line 960, in wait_for_engine_startup
+[0;36m(APIServer pid=1289727)[0;0m     raise RuntimeError(
+[0;36m(APIServer pid=1289727)[0;0m RuntimeError: Engine core initialization failed. See root cause above. Failed core proc(s): {}

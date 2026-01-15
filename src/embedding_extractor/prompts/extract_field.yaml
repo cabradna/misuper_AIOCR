@@ -1,0 +1,18 @@
+# Prompt template for single-field extraction
+# Used by SemanticExtractor._build_prompt()
+
+prompt: |-
+  Extrae el valor del campo "$field_name" del siguiente texto.
+
+  Campo: $field_name
+  Descripción: $description
+
+  Texto:
+  $chunk_text
+
+  Instrucciones:
+  - Si el valor está presente en el texto, responde SOLO con el valor extraído.
+  - Si el valor NO está presente en el texto, responde exactamente: null
+  - No agregues explicaciones ni texto adicional.
+
+  Respuesta:

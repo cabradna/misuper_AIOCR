@@ -1,0 +1,5 @@
+{
+  "model": "qwen3-14b-awq",
+  "error": "vLLM server did not start within 120s",
+  "timestamp": "2026-01-06T13:25:38.619239"
+}

@@ -1,0 +1,669 @@
+{
+  "experiment": "2.1",
+  "name": "Dual-Layer Baseline",
+  "model": "qwen3-1.7b",
+  "timestamp": "2026-01-13T19:03:22.169146",
+  "status": "success",
+  "error": null,
+  "latency_ms": 36269,
+  "overall_metrics": {
+    "accuracy_pct": 74.2,
+    "fields_correct": 23,
+    "fields_total": 31
+  },
+  "outcome_distribution": {
+    "AGREEMENT": 0,
+    "DISAGREEMENT": 0,
+    "BULK_ONLY": 24,
+    "PASSAGE_ONLY": 0,
+    "BOTH_ABSENT": 7
+  },
+  "outcome_accuracy": {
+    "AGREEMENT": null,
+    "DISAGREEMENT": null,
+    "BULK_ONLY": 95.8,
+    "PASSAGE_ONLY": null,
+    "BOTH_ABSENT": 0.0
+  },
+  "comparison_summary": {
+    "total_fields": 43,
+    "outcome_counts": {
+      "AGREEMENT": 0,
+      "DISAGREEMENT": 0,
+      "BULK_ONLY": 24,
+      "PASSAGE_ONLY": 0,
+      "BOTH_ABSENT": 19
+    },
+    "agreement_rate": 0.0,
+    "disagreement_fields": [],
+    "recovered_fields": []
+  },
+  "previously_failing": {
+    "recovered": 0,
+    "total": 8,
+    "fields": [
+      {
+        "field": "propiedad_numero",
+        "outcome": "BOTH_ABSENT",
+        "bulk_value": null,
+        "passage_value": null,
+        "final_value": null,
+        "ground_truth": 3636,
+        "is_correct": false,
+        "previously_failing": true
+      },
+      {
+        "field": "propiedad_folio",
+        "outcome": "BOTH_ABSENT",
+        "bulk_value": null,
+        "passage_value": null,
+        "final_value": null,
+        "ground_truth": 35,
+        "is_correct": false,
+        "previously_failing": true
+      },
+      {
+        "field": "propiedad_libro",
+        "outcome": "BOTH_ABSENT",
+        "bulk_value": null,
+        "passage_value": null,
+        "final_value": null,
+        "ground_truth": 41,
+        "is_correct": false,
+        "previously_failing": true
+      },
+      {
+        "field": "propiedad_municipio",
+        "outcome": "BOTH_ABSENT",
+        "bulk_value": null,
+        "passage_value": null,
+        "final_value": null,
+        "ground_truth": "Escuintla",
+        "is_correct": false,
+        "previously_failing": true
+      },
+      {
+        "field": "propiedad_departamento",
+        "outcome": "BOTH_ABSENT",
+        "bulk_value": null,
+        "passage_value": null,
+        "final_value": null,
+        "ground_truth": "Escuintla",
+        "is_correct": false,
+        "previously_failing": true
+      },
+      {
+        "field": "local_area_m2",
+        "outcome": "BOTH_ABSENT",
+        "bulk_value": null,
+        "passage_value": null,
+        "final_value": null,
+        "ground_truth": 1500.0,
+        "is_correct": false,
+        "previously_failing": true
+      },
+      {
+        "field": "incremento_indice",
+        "outcome": "BULK_ONLY",
+        "bulk_value": "Consumer Price Index (CPI)",
+        "passage_value": null,
+        "final_value": "Consumer Price Index (CPI)",
+        "ground_truth": "\"Consumer Price Index\" (CPI) de Guatemala",
+        "is_correct": false,
+        "previously_failing": true
+      },
+      {
+        "field": "exclusividad_lista",
+        "outcome": "BOTH_ABSENT",
+        "bulk_value": null,
+        "passage_value": null,
+        "final_value": null,
+        "ground_truth": "Panaderías, carnicerías, Dely, abarrotes importados o de cualquier tipo, Frutas y Verduras y licorerías",
+        "is_correct": false,
+        "previously_failing": true
+      }
+    ]
+  },
+  "passage_clusters": [
+    {
+      "fields": [
+        "arrendador_estado_civil",
+        "arrendador_nacionalidad",
+        "arrendador_domicilio"
+      ],
+      "center": 589,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "propiedad_departamento",
+        "propiedad_numero",
+        "registro_mercantil_folio",
+        "propiedad_folio",
+        "propiedad_libro",
+        "registro_mercantil_libro",
+        "propiedad_municipio"
+      ],
+      "center": 1854,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "licencia_area_minima",
+        "renta_ano1_2_por_m2",
+        "renta_ano3_4_por_m2",
+        "incremento_inicio_ano",
+        "incremento_indice",
+        "renta_ano1_2_porcentaje",
+        "renta_ano3_4_porcentaje",
+        "incremento_fin_ano",
+        "subarrendamiento_porcentaje",
+        "plazo_contrato_anos",
+        "plazo_forzoso_anos",
+        "plazo_maximo_entrega_meses",
+        "plazo_adaptacion_meses"
+      ],
+      "center": 3456,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "fecha_entrega",
+        "notario_nombre",
+        "porcentaje_locales_funcionamiento",
+        "centro_comercial_area_total",
+        "local_area_m2",
+        "centro_comercial_locales",
+        "propiedad_direccion"
+      ],
+      "center": 5248,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "centro_comercial_nombre",
+        "centro_comercial_estacionamientos",
+        "arrendador_edad",
+        "registro_mercantil_numero"
+      ],
+      "center": 7098,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "arrendador_empresa"
+      ],
+      "center": 7794,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "exclusividad_lista"
+      ],
+      "center": 9637,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "fecha_documento",
+        "arrendador_cargo",
+        "arrendador_nombre"
+      ],
+      "center": 11896,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "notario_acta_fecha",
+        "notario_acta_nombre"
+      ],
+      "center": 12992,
+      "passage_length": 800,
+      "extraction_success": true
+    }
+  ],
+  "field_analysis": [
+    {
+      "field": "fecha_documento",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "diez de septiembre de dos mil veinticinco",
+      "passage_value": null,
+      "final_value": "diez de septiembre de dos mil veinticinco",
+      "ground_truth": "diez de septiembre de dos mil veinticinco",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "notario_nombre",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "Andrés Melgar Guzmán",
+      "passage_value": null,
+      "final_value": "Andrés Melgar Guzmán",
+      "ground_truth": "Andrés Melgar Guzmán",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_nombre",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "Oscar Leonidas Cabrera Escalante",
+      "passage_value": null,
+      "final_value": "Oscar Leonidas Cabrera Escalante",
+      "ground_truth": "Oscar Leonidas Cabrera Escalante",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_edad",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "47",
+      "passage_value": null,
+      "final_value": "47",
+      "ground_truth": 47,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_estado_civil",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "casado",
+      "passage_value": null,
+      "final_value": "casado",
+      "ground_truth": "casado",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_nacionalidad",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "guatemalteco",
+      "passage_value": null,
+      "final_value": "guatemalteco",
+      "ground_truth": "guatemalteco",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_profesion",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "comerciante",
+      "passage_value": null,
+      "final_value": "comerciante",
+      "ground_truth": "comerciante",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_domicilio",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+      "passage_value": null,
+      "final_value": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+      "ground_truth": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_cui",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "1985 52025 0922",
+      "passage_value": null,
+      "final_value": "1985 52025 0922",
+      "ground_truth": "1985 52025 0922",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_cargo",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+      "passage_value": null,
+      "final_value": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+      "ground_truth": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "arrendador_empresa",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "INMOBILIARIA MATER TERRA, SOCIEDAD ANONIMA",
+      "passage_value": null,
+      "final_value": "INMOBILIARIA MATER TERRA, SOCIEDAD ANONIMA",
+      "ground_truth": "INMOBILIARIA MATER TERRA",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "notario_acta_fecha",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "notario_acta_nombre",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "registro_mercantil_numero",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "registro_mercantil_folio",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "registro_mercantil_libro",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "propiedad_numero",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": 3636,
+      "is_correct": false,
+      "previously_failing": true
+    },
+    {
+      "field": "propiedad_folio",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": 35,
+      "is_correct": false,
+      "previously_failing": true
+    },
+    {
+      "field": "propiedad_libro",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": 41,
+      "is_correct": false,
+      "previously_failing": true
+    },
+    {
+      "field": "propiedad_municipio",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": "Escuintla",
+      "is_correct": false,
+      "previously_failing": true
+    },
+    {
+      "field": "propiedad_departamento",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": "Escuintla",
+      "is_correct": false,
+      "previously_failing": true
+    },
+    {
+      "field": "propiedad_direccion",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "centro_comercial_nombre",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "LA TORRE MASAGUA",
+      "passage_value": null,
+      "final_value": "LA TORRE MASAGUA",
+      "ground_truth": "LA TORRE MASAGUA",
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "centro_comercial_locales",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "centro_comercial_estacionamientos",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "centro_comercial_area_total",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "local_area_m2",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": 1500.0,
+      "is_correct": false,
+      "previously_failing": true
+    },
+    {
+      "field": "fecha_entrega",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "plazo_maximo_entrega_meses",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "plazo_adaptacion_meses",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "4",
+      "passage_value": null,
+      "final_value": "4",
+      "ground_truth": 4,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "plazo_contrato_anos",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "30",
+      "passage_value": null,
+      "final_value": "30",
+      "ground_truth": 30,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "plazo_forzoso_anos",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "5",
+      "passage_value": null,
+      "final_value": "5",
+      "ground_truth": 5,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "porcentaje_locales_funcionamiento",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "70",
+      "passage_value": null,
+      "final_value": "70",
+      "ground_truth": 70,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "renta_ano1_2_por_m2",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "5.0",
+      "passage_value": null,
+      "final_value": "5.0",
+      "ground_truth": 5.0,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "renta_ano1_2_porcentaje",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "2.5",
+      "passage_value": null,
+      "final_value": "2.5",
+      "ground_truth": 2.5,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "renta_ano3_4_por_m2",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "5.5",
+      "passage_value": null,
+      "final_value": "5.5",
+      "ground_truth": 5.5,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "renta_ano3_4_porcentaje",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "2.5",
+      "passage_value": null,
+      "final_value": "2.5",
+      "ground_truth": 2.5,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "incremento_inicio_ano",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "5",
+      "passage_value": null,
+      "final_value": "5",
+      "ground_truth": 5,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "incremento_indice",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "Consumer Price Index (CPI)",
+      "passage_value": null,
+      "final_value": "Consumer Price Index (CPI)",
+      "ground_truth": "\"Consumer Price Index\" (CPI) de Guatemala",
+      "is_correct": false,
+      "previously_failing": true
+    },
+    {
+      "field": "incremento_fin_ano",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "15",
+      "passage_value": null,
+      "final_value": "15",
+      "ground_truth": 15,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "exclusividad_lista",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": "Panaderías, carnicerías, Dely, abarrotes importados o de cualquier tipo, Frutas y Verduras y licorerías",
+      "is_correct": false,
+      "previously_failing": true
+    },
+    {
+      "field": "subarrendamiento_porcentaje",
+      "outcome": "BULK_ONLY",
+      "bulk_value": "20",
+      "passage_value": null,
+      "final_value": "20",
+      "ground_truth": 20,
+      "is_correct": true,
+      "previously_failing": false
+    },
+    {
+      "field": "licencia_area_minima",
+      "outcome": "BOTH_ABSENT",
+      "bulk_value": null,
+      "passage_value": null,
+      "final_value": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "previously_failing": false
+    }
+  ],
+  "gpu": {
+    "vram_before_mb": 11340,
+    "vram_after_mb": 11262
+  }
+}

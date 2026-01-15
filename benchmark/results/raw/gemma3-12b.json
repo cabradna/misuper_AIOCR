@@ -1,0 +1,5 @@
+{
+  "model": "gemma3-12b",
+  "error": "vLLM server did not start within 120s",
+  "timestamp": "2026-01-05T19:45:17.917990"
+}

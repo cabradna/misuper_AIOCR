@@ -1,0 +1,14 @@
+# Passage Extraction Prompt Template
+# For Layer 2: Schema-driven passage extraction
+# Created: 2026-01-13
+# Updated: 2026-01-14 - Simplified for small models (Qwen3-1.7B)
+# Note: Verbose prompts cause empty {} responses from small models
+
+prompt: |-
+  Extract these fields from the text:
+  $fields_text
+
+  Text:
+  $passage_text
+
+  Return JSON. Use null for fields not found.

@@ -1,0 +1,287 @@
+{
+  "model": "llama32-3b",
+  "backend": "vllm",
+  "timestamp": "2026-01-06T18:26:55.821306",
+  "status": "success",
+  "metrics": {
+    "fields_correct": 19,
+    "fields_total": 36,
+    "accuracy_pct": 52.8,
+    "fields_extracted": 32,
+    "hallucinations": 7,
+    "latency_ms": 18172,
+    "tokens_in": 5290,
+    "tokens_out": 854
+  },
+  "gpu": {
+    "vram_before_mb": 11262,
+    "vram_after_mb": 11257
+  },
+  "error": null,
+  "extraction_result": {
+    "fecha_documento": "diez de septiembre de dos mil veinticinco",
+    "notario_nombre": "Andrés Melgar Guzmán",
+    "arrendador_nombre": "Oscar Leonidas Cabrera Escalante",
+    "arrendador_edad": "47",
+    "arrendador_edad_texto": "cuarenta y siete",
+    "arrendador_estado_civil": "casado",
+    "arrendador_nacionalidad": "guatemalteco",
+    "arrendador_profesion": "comerciante",
+    "arrendador_domicilio": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+    "arrendador_cui": "1985 52025 0922",
+    "arrendador_cui_texto": "Documento Personal de Identificación un mil novecientos ochenta y cinco cincuenta y dos mil veinticinco cero novecientos veintidós",
+    "arrendador_cargo": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+    "arrendador_empresa": "INMOBILIARIA MATER TERRA, SOCIEDAD ANÓNIMA",
+    "notario_acta_fecha": "diez de septiembre de dos mil veinticinco",
+    "notario_acta_nombre": "Andrés Melgar Guzmán",
+    "registro_mercantil_numero": null,
+    "registro_mercantil_folio": null,
+    "registro_mercantil_libro": null,
+    "propiedad_numero": null,
+    "propiedad_folio": null,
+    "propiedad_libro": null,
+    "propiedad_municipio": "Escuintla",
+    "propiedad_departamento": "Quetzaltenango",
+    "propiedad_direccion": null,
+    "centro_comercial_nombre": "LA TORRE MASAGUA",
+    "centro_comercial_locales": null,
+    "centro_comercial_estacionamientos": null,
+    "centro_comercial_area_total": null,
+    "local_area_m2": null,
+    "local_area_texto": null,
+    "fecha_entrega": null,
+    "plazo_maximo_entrega_meses": 3,
+    "plazo_adaptacion_meses": null,
+    "plazo_adaptacion_meses_texto": null,
+    "plazo_contrato_anos": 30,
+    "plazo_contrato_anos_texto": "treinta años",
+    "plazo_forzoso_anos": 5,
+    "porcentaje_locales_funcionamiento": null,
+    "porcentaje_locales_funcionamiento_texto": null,
+    "renta_ano1_2_por_m2": 5.0,
+    "renta_ano1_2_por_m2_texto": "US$ 5.00 por m² + IVA o 2.50% sobre ventas + IVA",
+    "renta_ano1_2_porcentaje": 2.5,
+    "renta_ano1_2_porcentaje_texto": "2.50% sobre ventas",
+    "renta_ano3_4_por_m2": 5.5,
+    "renta_ano3_4_por_m2_texto": "US$ 5.50 por m² + IVA o 2.50% sobre ventas + IVA",
+    "renta_ano3_4_porcentaje": 2.5,
+    "renta_ano3_4_porcentaje_texto": "2.50% sobre ventas",
+    "incremento_inicio_ano": 5,
+    "incremento_indice": "CPI de Guatemala",
+    "incremento_fin_ano": null,
+    "exclusividad_lista": null,
+    "subarrendamiento_porcentaje": null,
+    "subarrendamiento_porcentaje_texto": null,
+    "licencia_area_minima": null
+  },
+  "field_details": {
+    "fecha_documento": {
+      "status": "correct",
+      "expected": "diez de septiembre de dos mil veinticinco",
+      "got": "diez de septiembre de dos mil veinticinco"
+    },
+    "notario_nombre": {
+      "status": "correct",
+      "expected": "Andrés Melgar Guzmán",
+      "got": "Andrés Melgar Guzmán"
+    },
+    "arrendador_nombre": {
+      "status": "correct",
+      "expected": "Oscar Leonidas Cabrera Escalante",
+      "got": "Oscar Leonidas Cabrera Escalante"
+    },
+    "arrendador_edad": {
+      "status": "correct",
+      "expected": 47,
+      "got": "47"
+    },
+    "arrendador_edad_texto": {
+      "status": "correct",
+      "expected": "cuarenta y siete",
+      "got": "cuarenta y siete"
+    },
+    "arrendador_estado_civil": {
+      "status": "correct",
+      "expected": "casado",
+      "got": "casado"
+    },
+    "arrendador_nacionalidad": {
+      "status": "correct",
+      "expected": "guatemalteco",
+      "got": "guatemalteco"
+    },
+    "arrendador_profesion": {
+      "status": "correct",
+      "expected": "comerciante",
+      "got": "comerciante"
+    },
+    "arrendador_domicilio": {
+      "status": "incorrect",
+      "expected": "el Municipio de Costa Cuca, departamento de Quetzaltenango",
+      "got": "Municipio de Costa Cuca, departamento de Quetzaltenango"
+    },
+    "arrendador_cui": {
+      "status": "correct",
+      "expected": "1985 52025 0922",
+      "got": "1985 52025 0922"
+    },
+    "arrendador_cui_texto": {
+      "status": "incorrect",
+      "expected": "un mil novecientos ochenta y cinco cincuenta y dos mil veinticinco cero novecientos veintidós",
+      "got": "Documento Personal de Identificación un mil novecientos ochenta y cinco cincuenta y dos mil veinticinco cero novecientos veintidós"
+    },
+    "arrendador_cargo": {
+      "status": "correct",
+      "expected": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+      "got": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL"
+    },
+    "arrendador_empresa": {
+      "status": "incorrect",
+      "expected": "INMOBILIARIA MATER TERRA",
+      "got": "INMOBILIARIA MATER TERRA, SOCIEDAD ANÓNIMA"
+    },
+    "notario_acta_fecha": {
+      "status": "hallucination",
+      "got": "diez de septiembre de dos mil veinticinco"
+    },
+    "notario_acta_nombre": {
+      "status": "hallucination",
+      "got": "Andrés Melgar Guzmán"
+    },
+    "propiedad_numero": {
+      "status": "incorrect",
+      "expected": 3636,
+      "got": null
+    },
+    "propiedad_folio": {
+      "status": "incorrect",
+      "expected": 35,
+      "got": null
+    },
+    "propiedad_libro": {
+      "status": "incorrect",
+      "expected": 41,
+      "got": null
+    },
+    "propiedad_municipio": {
+      "status": "correct",
+      "expected": "Escuintla",
+      "got": "Escuintla"
+    },
+    "propiedad_departamento": {
+      "status": "incorrect",
+      "expected": "Escuintla",
+      "got": "Quetzaltenango"
+    },
+    "centro_comercial_nombre": {
+      "status": "correct",
+      "expected": "LA TORRE MASAGUA",
+      "got": "LA TORRE MASAGUA"
+    },
+    "local_area_m2": {
+      "status": "incorrect",
+      "expected": 1500.0,
+      "got": null
+    },
+    "local_area_texto": {
+      "status": "incorrect",
+      "expected": "mil quinientos metros cuadrados",
+      "got": null
+    },
+    "plazo_maximo_entrega_meses": {
+      "status": "hallucination",
+      "got": 3
+    },
+    "plazo_adaptacion_meses": {
+      "status": "incorrect",
+      "expected": 4,
+      "got": null
+    },
+    "plazo_adaptacion_meses_texto": {
+      "status": "incorrect",
+      "expected": "cuatro",
+      "got": null
+    },
+    "plazo_contrato_anos": {
+      "status": "correct",
+      "expected": 30,
+      "got": 30
+    },
+    "plazo_contrato_anos_texto": {
+      "status": "incorrect",
+      "expected": "treinta",
+      "got": "treinta años"
+    },
+    "plazo_forzoso_anos": {
+      "status": "correct",
+      "expected": 5,
+      "got": 5
+    },
+    "porcentaje_locales_funcionamiento": {
+      "status": "incorrect",
+      "expected": 70,
+      "got": null
+    },
+    "renta_ano1_2_por_m2": {
+      "status": "correct",
+      "expected": 5.0,
+      "got": 5.0
+    },
+    "renta_ano1_2_por_m2_texto": {
+      "status": "hallucination",
+      "got": "US$ 5.00 por m² + IVA o 2.50% sobre ventas + IVA"
+    },
+    "renta_ano1_2_porcentaje": {
+      "status": "correct",
+      "expected": 2.5,
+      "got": 2.5
+    },
+    "renta_ano1_2_porcentaje_texto": {
+      "status": "hallucination",
+      "got": "2.50% sobre ventas"
+    },
+    "renta_ano3_4_por_m2": {
+      "status": "correct",
+      "expected": 5.5,
+      "got": 5.5
+    },
+    "renta_ano3_4_por_m2_texto": {
+      "status": "hallucination",
+      "got": "US$ 5.50 por m² + IVA o 2.50% sobre ventas + IVA"
+    },
+    "renta_ano3_4_porcentaje": {
+      "status": "correct",
+      "expected": 2.5,
+      "got": 2.5
+    },
+    "renta_ano3_4_porcentaje_texto": {
+      "status": "hallucination",
+      "got": "2.50% sobre ventas"
+    },
+    "incremento_inicio_ano": {
+      "status": "correct",
+      "expected": 5,
+      "got": 5
+    },
+    "incremento_indice": {
+      "status": "incorrect",
+      "expected": "\"Consumer Price Index\" (CPI) de Guatemala",
+      "got": "CPI de Guatemala"
+    },
+    "incremento_fin_ano": {
+      "status": "incorrect",
+      "expected": 15,
+      "got": null
+    },
+    "exclusividad_lista": {
+      "status": "incorrect",
+      "expected": "Panaderías, carnicerías, Dely, abarrotes importados o de cualquier tipo, Frutas y Verduras y licorerías",
+      "got": null
+    },
+    "subarrendamiento_porcentaje": {
+      "status": "incorrect",
+      "expected": 20,
+      "got": null
+    }
+  }
+}

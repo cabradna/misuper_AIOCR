@@ -1,0 +1,84 @@
+# Minuta Template - Contract for Commercial Lease
+# Source: Minuta_prueba_IA.md (derived from Minuta prueba IA.docx)
+# Total: 54 fields (32 single + 11 pairs)
+# Placeholders use double-brace syntax: campo_nombre
+
+content: |
+  NÚMERO __________ (__).
+
+  CONTRATO DE ARRENDAMIENTO
+
+  En la ciudad de Guatemala, el {{fecha_documento}}, Ante Mí, {{notario_nombre}}, Notario, comparecen:
+
+  Por una parte el {{arrendador_nombre}}, quien declara ser de {{arrendador_edad_texto}} ({{arrendador_edad}}) años de edad, {{arrendador_estado_civil}}, {{arrendador_nacionalidad}}, {{arrendador_profesion}}, con domicilio en {{arrendador_domicilio}} y de paso por esta ciudad, se identifica con el Documento Personal de Identificación -DPI- con Código Único de Identificación -CUI- {{arrendador_cui_texto}} ({{arrendador_cui}}), extendido por el Registro Nacional de las Personas de la República de Guatemala, quien comparece en su calidad de {{arrendador_cargo}} y Representante Legal de la entidad {{arrendador_empresa}}, SOCIEDAD ANÓNIMA calidad que acredita con su nombramiento contenido en el acta notarial autorizada en esta ciudad el {{notario_acta_fecha}} por la notario {{notario_acta_nombre}}, el cual se encuentra inscrito en el Registro Mercantil General de la República bajo el número {{registro_mercantil_numero}}, folio {{registro_mercantil_folio}}, del libro {{registro_mercantil_libro}} de Auxiliares de Comercio entidad en adelante referida simple e indistintamente como "LA PARTE ARRENDANTE" o "LA ARRENDANTE";
+
+  y por la otra, comparece el Ingeniero ALEJANDRO ARRIOLA TARACENA, quien declara ser de sesenta y dos años de edad, casado, guatemalteco, Ingeniero Industrial, de este domicilio y quien se identifica con el Documento Personal de Identificación –DPI- con Código Único de Identificación –CUI- dos mil ciento noventa y uno, noventa y un mil doscientos setenta y uno, cero ciento uno (2191 91271 0101) extendido por el Registro Nacional de las Personas de la República de Guatemala -RENAP-, quien comparece en su calidad de GERENTE ADMINISTRATIVO Y REPRESENTANTE LEGAL de la entidad UNISUPER, SOCIEDAD ANÓNIMA calidad que acredita con la constancia legal de su nombramiento contenido en el acta notarial autorizada en esta ciudad el siete de noviembre de dos mil once, por el Notario Fernando Ramón Marín Amaya, e inscrito en el Registro Mercantil General de la República bajo el número trescientos sesenta y seis mil novecientos treinta y uno (366931), folio doscientos ochenta y nueve (289) del libro doscientos noventa y cuatro (294) de Auxiliares de Comercio, entidad en adelante referida indistintamente como "LA ARRENDATARIA" o "LA PARTE ARRENDATARIA".
+
+  Hago constar:
+  a) Que los comparecientes se identificaron con los documentos de identificación relacionados, los cuales tuve a la vista;
+  b) Que las representaciones que se ejercitan son suficientes de conformidad con la ley y a mi juicio para la celebración del presente contrato, y de haber tenido a la vista la documentación con que se acreditan las mismas;
+  c) Que los comparecientes me aseguran ser de las generales consignadas y hallarse en el libre ejercicio de sus derechos civiles para celebrar el presente contrato de ARRENDAMIENTO DE BIEN INMUEBLE contenido en las cláusulas siguientes:
+
+  PRIMERA: ANTECEDENTES
+
+  El señor {{arrendador_nombre}}, en la calidad con que actúa, que su representada la entidad {{arrendador_empresa}}, SOCIEDAD ANÓNIMA:
+
+  i) es única y legitima propietaria de la finca inscrita en el Registro General de la Propiedad bajo el {{propiedad_numero}} folio {{propiedad_folio}} del libro {{propiedad_libro}} de {{propiedad_departamento}}, que consiste en finca ubicada en municipio de {{propiedad_municipio}}, departamento de {{propiedad_departamento}}, y está ubicado en {{propiedad_direccion}};
+
+  ii) Que el inmueble objeto de este contrato se encuentra libre de gravámenes, anotaciones y limitaciones que pudieren afectar los derechos de la Arrendataria, sujetándose la Arrendante al saneamiento de ley;
+
+  iii) Dentro del inmueble aquí relacionado su representada la entidad INMOBILIARIA MATER TERRA, SOCIEDAD ANÓNIMA, a su costo y responsabilidad está desarrollando la construcción y funcionamiento de un Centro Comercial que se denominará {{centro_comercial_nombre}}, el cual se describe así:
+     a) Está ubicado en {{propiedad_direccion}};
+     b) Tiene su acceso principal en {{propiedad_direccion}};
+     c) Cuenta con {{centro_comercial_locales}} locales;
+     d) Cuenta con {{centro_comercial_estacionamientos}} estacionamientos;
+     e) tiene un área total de construcción de {{centro_comercial_area_total}} metros cuadrados;
+     f) Cuenta con los elementos y servicios comunes siguientes: iluminación, limpieza, mantenimiento y seguridad de áreas comunes, basurero, cuarto eléctrico, cisterna, cuartos para mantenimiento, bodegas, dos baterías de baño, dos áreas de carga y descarga, cuarto de bombas, lobby de sótanos y comercios, ductos y cuarto de monitoreo y seguridad.
+
+  Toda la descripción del Centro Comercial en cuanto a su diseño y descripción es la contenida en el anexo uno el cual se protocoliza en el presente instrumento, denominado Memoria Descriptiva de Proyecto Centro Comercial {{centro_comercial_nombre}}.
+
+  iv) Dentro del centro comercial, en un área de {{propiedad_direccion}} se encontrará el local identificado como "Local La Torre" del centro comercial {{centro_comercial_nombre}}, el cual es el local objeto de este contrato. El Local contará con un área de construcción de {{local_area_texto}} ({{local_area_m2}} m²), y contará con las características y condiciones contenidas en los planos arquitectónicos que se protocolizan al presente instrumento como anexo, y el manual DE DESARROLLADOR DE UNISUPER que se protocoliza en el presente instrumento. El área de construcción del local podrá variar hasta un cinco por ciento en más o menos, pero no podrá modificarse su distribución ni localización respecto del resto del centro comercial. El local lo entregará la Arrendante en buenas condiciones y en total disponibilidad, tal y como se hace constar en los planos, manual y demás anexos que se protocolizan en este instrumento. A la fracción de inmueble y construcción objeto de este contrato, se le denominará en su conjunto en el presente instrumento indistintamente como "el bien", "el inmueble", "el local comercial" o "el local".
+
+  SEGUNDA: DEL ARRENDAMIENTO
+
+  Manifiestan los comparecientes, en la calidad con que actúan, que por el presente instrumento otorgan contrato de ARRENDAMIENTO del local comercial denominado Local La Torre del complejo {{centro_comercial_nombre}}, ya identificado, arrendamiento que se sujetará a las estipulaciones contenidas en las leyes guatemaltecas, las estipuladas contenidas en este instrumento y documentos que se protocolizan, y las siguientes:
+
+  A) OBJETO
+  El objeto del presente contrato es el local La Torre del Complejo Comercial {{centro_comercial_nombre}} identificado en la cláusula que antecede, el cual la Arrendante construirá bajo su costo y responsabilidad de conformidad con las condiciones, estipulaciones y términos contenidos en el presente contrato, los anexos y manual de especificaciones técnicas ya relacionados que forman parte de este instrumento, el cual deberá entregar a la Arrendataria totalmente limpio, libre de gravámenes, anotaciones y limitaciones, y en total disposición. La Arrendante será la única y exclusiva responsable de la construcción del local conforme lo pactado en este instrumento, y que la misma se haga conforme los términos y condiciones aquí pactados, siendo a su costa y responsabilidad todos los rubros que ello implique, incluyendo autorizaciones y licencias municipales.
+
+  B) ENTREGA Y RECEPCIÓN DEL LOCAL OBJETO DEL ARRENDAMIENTO
+
+  B.1) Entrega
+  La Arrendante entregará a la Arrendataria el local objeto de este contrato, conforme los términos y condiciones aquí pactados a más tardar el {{fecha_entrega}}. La fecha podrá variar si la arrendante comunica por escrito con acuse de recepción con tres meses de anticipación a La Arrendataria de la nueva fecha, pero dicha fecha no podrá ser mayor a {{plazo_maximo_entrega_meses}} meses contados a partir de la fecha de suscripción del presente contrato.
+
+  B.3) Atraso en la entrega del local
+  Las partes de común acuerdo pactan que la entrega del local objeto de este contrato podrá atrasarse hasta por un máximo de veinticuatro (24) meses contados a partir de la fecha de suscripción del presente contrato. En caso la entrega y recepción del local a entera satisfacción de la Arrendataria no se verificara a más tardar veinticuatro (24) meses contados a partir de la presente fecha, la Arrendataria podrá dar por terminado el presente contrato de forma anticipada sin responsabilidad de su parte, y sin perjuicio del plazo forzoso.
+
+  B.4) Período de adaptación
+  La Arrendataria gozará de un período de {{plazo_adaptacion_meses_texto}} ({{plazo_adaptacion_meses}}) meses contados a partir de la fecha de recepción a entera satisfacción del local objeto de este contrato, para adaptar el local al destino que se le dará. Durante este plazo, la Arrendataria no estará obligada a pagar ningún monto en concepto de renta, mantenimiento ni otro concepto.
+
+  C) PLAZO
+  El plazo del presente contrato es de {{plazo_contrato_anos_texto}} ({{plazo_contrato_anos}}) AÑOS contados a partir de la fecha en que se reciba el local a entera satisfacción de la Arrendataria conforme los términos y condiciones aquí pactados. Esta fecha podrá quedar en documento privado, acta administrativa o acta notarial, a criterio de la Arrendataria. Pactan las partes que los primeros {{plazo_forzoso_anos}} AÑOS del plazo del contrato serán de carácter forzoso.
+
+  E) RENTA
+
+  E.1) Fecha a partir de la cual se paga renta
+  La Arrendataria estará obligada a pagar la renta, conforme lo aquí pactado, transcurridos los {{plazo_adaptacion_meses_texto}} ({{plazo_adaptacion_meses}}) meses del plazo de adaptación del local objeto de este contrato o a partir de la apertura del local al público, lo que suceda primero. La Arrendataria estará obligada a pagar la renta siempre y cuando se encuentre en funcionamiento al menos el {{porcentaje_locales_funcionamiento_texto}} por ciento ({{porcentaje_locales_funcionamiento}}%) del total de los locales del complejo comercial, sin incluir el local objeto de este contrato, y estén terminados y en total funcionamiento todos los servicios y áreas comunes.
+
+  E.2) Monto de la Renta
+
+  E.2.i) Las partes pactan que durante los primeros dos años contados a partir de la fecha en que la Arrendataria esté obligada a pagar renta, la Arrendataria pagará una renta base mensual equivalente a {{renta_ano1_2_por_m2_texto}} Dólares de los Estados Unidos de América ({{renta_ano1_2_por_m2}}) por metro cuadrado, o el equivalente al {{renta_ano1_2_porcentaje_texto}} por ciento ({{renta_ano1_2_porcentaje}}%) del total de ventas netas que la Arrendataria haya generado en el local objeto de este contrato el mes inmediato anterior más el monto correspondiente al Impuesto al Valor Agregado (IVA), lo que sea mayor;
+
+  E.2.ii) Durante el tercer y cuarto año contados a partir de la fecha en que la Arrendataria esté obligada a pagar renta, la Arrendataria pagará una renta base mensual equivalente a {{renta_ano3_4_por_m2_texto}} Dólares de los Estados Unidos de América ({{renta_ano3_4_por_m2}}) por metro cuadrado, o el equivalente al {{renta_ano3_4_porcentaje_texto}} por ciento ({{renta_ano3_4_porcentaje}}%) del total de ventas netas que la Arrendataria haya generado en el local objeto de este contrato el mes inmediato anterior más el monto correspondiente al Impuesto al Valor Agregado (IVA), lo que sea mayor.
+
+  E.4) Incremento
+  Del año {{incremento_inicio_ano}} contados a partir de la fecha en que se generó la obligación de pagar renta, la renta base se incrementará anualmente aplicando a la última renta base vigente el {{incremento_indice}} más reciente que se hubiera publicado antes de que el aumento de renta se aplique. Es decir que a partir del año {{incremento_fin_ano}} contado a partir de la fecha en que se generó la obligación de pagar renta ya no se aplicará incremento alguno.
+
+  K) EXCLUSIVIDAD
+  La Arrendante no permitirá la instalación y funcionamiento en el complejo comercial de negocios o comercios que compitan directa o indirectamente con la Arrendataria, entendiéndose por esto: {{exclusividad_lista}}
+
+  N) SUBARRENDAMIENTO
+  Manifiestan las partes en las calidades con que actúan que la Arrendataria queda facultada expresamente para subarrendar parcialmente el local objeto de este contrato hasta por un {{subarrendamiento_porcentaje_texto}} por ciento ({{subarrendamiento_porcentaje}}%) del área total del local. En caso La Arrendataria necesitare subarrendar un área mayor al veinte por ciento deberá contar con la aprobación previa y por escrito de la Arrendante.
+
+  P) LICENCIAS Y AUTORIZACIONES
+  La Arrendante será responsable de tramitar y solicitar la licencia de impacto ambiental; el documento de estudio del impacto ambiental también será responsabilidad de la Arrendante y deberá incluir todas las características de operación de un supermercado de al menos {{licencia_area_minima}} metros cuadrados.

@@ -1,0 +1,28 @@
+{
+  "model": "gemini-3-pro-preview",
+  "method": "pymupdf4llm text extraction",
+  "correct": 0,
+  "total": 18,
+  "accuracy": 0.0,
+  "extracted": {
+    "fecha_documento": null,
+    "arrendador_nombre": null,
+    "arrendador_edad": null,
+    "arrendador_estado_civil": null,
+    "arrendador_nacionalidad": null,
+    "arrendador_profesion": null,
+    "arrendador_domicilio": null,
+    "arrendador_cui": null,
+    "arrendador_cargo": null,
+    "arrendador_empresa": null,
+    "centro_comercial_nombre": null,
+    "centro_comercial_locales": null,
+    "centro_comercial_estacionamientos": null,
+    "local_area_m2": null,
+    "plazo_contrato_anos": null,
+    "plazo_forzoso_anos": null,
+    "renta_ano1_2_por_m2": null,
+    "porcentaje_locales_funcionamiento": null
+  },
+  "raw_response": "```json\n{\n  \"fecha_documento\": null,\n  \"arrendador_nombre\": null,\n  \"arrendador_edad\": null,\n  \"arrendador_estado_civil\": null,\n  \"arrendador_nacionalidad\": null,\n  \"arrendador_profesion\": null,\n  \"arrendador_domicilio\": null,\n  \"arrendador_cui\": null,\n  \"arrendador_cargo\": null,\n  \"arrendador_empresa\": null,\n  \"centro_comercial_nombre\": null,\n  \"centro_comercial_locales\": null,\n  \"centro_comercial_estacionamientos\": null,\n  \"local_area_m2\": null,\n  \"plazo_contrato_anos\": null,\n  \"plazo_forzoso_anos\": null,\n  \"renta_ano1_2_por_m2\": null,\n  \"porcentaje_locales_funcionamiento\": null\n}\n```"
+}

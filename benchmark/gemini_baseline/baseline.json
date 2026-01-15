@@ -1,0 +1,8 @@
+{
+  "model": "gemini-3-pro-preview",
+  "accuracy": 100.0,
+  "description": "Gemini baseline using multimodal PDF reading - treated as ground truth",
+  "extraction_date": "2025-12-19",
+  "fields_extracted": 18,
+  "notes": "Gemini uses native PDF vision capabilities, while benchmark models use OCR-extracted text"
+}

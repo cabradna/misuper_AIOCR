@@ -1,0 +1,23 @@
+{
+  "model": "smollm2-1.7b",
+  "backend": "vllm",
+  "timestamp": "2026-01-06T18:43:45.398826",
+  "status": "parse_error",
+  "metrics": {
+    "fields_correct": 0,
+    "fields_total": 36,
+    "accuracy_pct": 0,
+    "fields_extracted": 0,
+    "hallucinations": 0,
+    "latency_ms": 13799,
+    "tokens_in": 7122,
+    "tokens_out": 1070
+  },
+  "gpu": {
+    "vram_before_mb": 10903,
+    "vram_after_mb": 10903
+  },
+  "error": "JSON parse error: Unterminated string starting at: line 49 column 3 (char 1842)",
+  "extraction_result": null,
+  "field_details": {}
+}

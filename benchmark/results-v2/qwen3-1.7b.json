@@ -1,0 +1,179 @@
+{
+  "model": "qwen3-1.7b",
+  "backend": "vllm",
+  "timestamp": "2026-01-15T13:14:19.127552",
+  "status": "success",
+  "metrics": {
+    "fields_correct": 0,
+    "fields_total": 31,
+    "accuracy_pct": 0.0,
+    "fields_extracted": 0,
+    "hallucinations": 0,
+    "latency_ms": 1557,
+    "tokens_in": 5254,
+    "tokens_out": 3
+  },
+  "gpu": {
+    "vram_before_mb": 11722,
+    "vram_after_mb": 11698
+  },
+  "error": null,
+  "extraction_result": {},
+  "field_details": {
+    "fecha_documento": {
+      "status": "incorrect",
+      "expected": "diez de septiembre de dos mil veinticinco",
+      "got": null
+    },
+    "notario_nombre": {
+      "status": "incorrect",
+      "expected": "Andrés Melgar Guzmán",
+      "got": null
+    },
+    "arrendador_nombre": {
+      "status": "incorrect",
+      "expected": "Oscar Leonidas Cabrera Escalante",
+      "got": null
+    },
+    "arrendador_edad": {
+      "status": "incorrect",
+      "expected": 47,
+      "got": null
+    },
+    "arrendador_estado_civil": {
+      "status": "incorrect",
+      "expected": "casado",
+      "got": null
+    },
+    "arrendador_nacionalidad": {
+      "status": "incorrect",
+      "expected": "guatemalteco",
+      "got": null
+    },
+    "arrendador_profesion": {
+      "status": "incorrect",
+      "expected": "comerciante",
+      "got": null
+    },
+    "arrendador_domicilio": {
+      "status": "incorrect",
+      "expected": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+      "got": null
+    },
+    "arrendador_cui": {
+      "status": "incorrect",
+      "expected": "1985 52025 0922",
+      "got": null
+    },
+    "arrendador_cargo": {
+      "status": "incorrect",
+      "expected": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+      "got": null
+    },
+    "arrendador_empresa": {
+      "status": "incorrect",
+      "expected": "INMOBILIARIA MATER TERRA",
+      "got": null
+    },
+    "propiedad_numero": {
+      "status": "incorrect",
+      "expected": 3636,
+      "got": null
+    },
+    "propiedad_folio": {
+      "status": "incorrect",
+      "expected": 35,
+      "got": null
+    },
+    "propiedad_libro": {
+      "status": "incorrect",
+      "expected": 41,
+      "got": null
+    },
+    "propiedad_municipio": {
+      "status": "incorrect",
+      "expected": "Escuintla",
+      "got": null
+    },
+    "propiedad_departamento": {
+      "status": "incorrect",
+      "expected": "Escuintla",
+      "got": null
+    },
+    "centro_comercial_nombre": {
+      "status": "incorrect",
+      "expected": "LA TORRE MASAGUA",
+      "got": null
+    },
+    "local_area_m2": {
+      "status": "incorrect",
+      "expected": 1500.0,
+      "got": null
+    },
+    "plazo_adaptacion_meses": {
+      "status": "incorrect",
+      "expected": 4,
+      "got": null
+    },
+    "plazo_contrato_anos": {
+      "status": "incorrect",
+      "expected": 30,
+      "got": null
+    },
+    "plazo_forzoso_anos": {
+      "status": "incorrect",
+      "expected": 5,
+      "got": null
+    },
+    "porcentaje_locales_funcionamiento": {
+      "status": "incorrect",
+      "expected": 70,
+      "got": null
+    },
+    "renta_ano1_2_por_m2": {
+      "status": "incorrect",
+      "expected": 5.0,
+      "got": null
+    },
+    "renta_ano1_2_porcentaje": {
+      "status": "incorrect",
+      "expected": 2.5,
+      "got": null
+    },
+    "renta_ano3_4_por_m2": {
+      "status": "incorrect",
+      "expected": 5.5,
+      "got": null
+    },
+    "renta_ano3_4_porcentaje": {
+      "status": "incorrect",
+      "expected": 2.5,
+      "got": null
+    },
+    "incremento_inicio_ano": {
+      "status": "incorrect",
+      "expected": 5,
+      "got": null
+    },
+    "incremento_indice": {
+      "status": "incorrect",
+      "expected": "\"Consumer Price Index\" (CPI) de Guatemala",
+      "got": null
+    },
+    "incremento_fin_ano": {
+      "status": "incorrect",
+      "expected": 15,
+      "got": null
+    },
+    "exclusividad_lista": {
+      "status": "incorrect",
+      "expected": "Panaderías, carnicerías, Dely, abarrotes importados o de cualquier tipo, Frutas y Verduras y licorerías",
+      "got": null
+    },
+    "subarrendamiento_porcentaje": {
+      "status": "incorrect",
+      "expected": 20,
+      "got": null
+    }
+  }
+}

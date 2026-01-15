@@ -1,0 +1,234 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "MinutaExtractionSchema",
+  "description": "Schema derived from Minuta_prueba_IA.md — Total: 54 fields (32 single + 11 pairs)",
+  "type": "object",
+  "properties": {
+    "fecha_documento": {
+      "type": "string",
+      "description": "Fecha del documento en español (ej: diez de septiembre de dos mil veinticinco)"
+    },
+    "notario_nombre": {
+      "type": "string",
+      "description": "Nombre del notario que autoriza el contrato"
+    },
+    "arrendador_nombre": {
+      "type": "string",
+      "description": "Nombre completo del arrendador/representante legal"
+    },
+    "arrendador_edad": {
+      "type": "integer",
+      "description": "Edad del arrendador en años (solo número)"
+    },
+    "arrendador_edad_texto": {
+      "type": "string",
+      "description": "Edad del arrendador escrita en español (ej: cuarenta y siete)"
+    },
+    "arrendador_estado_civil": {
+      "type": "string",
+      "description": "Estado civil del arrendador (casado, soltero, etc.)"
+    },
+    "arrendador_nacionalidad": {
+      "type": "string",
+      "description": "Nacionalidad del arrendador (guatemalteco, etc.)"
+    },
+    "arrendador_profesion": {
+      "type": "string",
+      "description": "Profesión u ocupación del arrendador"
+    },
+    "arrendador_domicilio": {
+      "type": "string",
+      "description": "Domicilio del arrendador"
+    },
+    "arrendador_cui": {
+      "type": "string",
+      "description": "CUI del arrendador en formato numérico (XXXX XXXXX XXXX)"
+    },
+    "arrendador_cui_texto": {
+      "type": "string",
+      "description": "CUI del arrendador escrito en palabras"
+    },
+    "arrendador_cargo": {
+      "type": "string",
+      "description": "Cargo del arrendador (ej: ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL)"
+    },
+    "arrendador_empresa": {
+      "type": "string",
+      "description": "Nombre de la empresa del arrendador (sin SOCIEDAD ANÓNIMA)"
+    },
+    "notario_acta_fecha": {
+      "type": "string",
+      "description": "Fecha del acta notarial de nombramiento del arrendador"
+    },
+    "notario_acta_nombre": {
+      "type": "string",
+      "description": "Nombre del notario que autorizó el acta de nombramiento"
+    },
+    "registro_mercantil_numero": {
+      "type": "integer",
+      "description": "Número de inscripción en el Registro Mercantil"
+    },
+    "registro_mercantil_folio": {
+      "type": "integer",
+      "description": "Folio del Registro Mercantil"
+    },
+    "registro_mercantil_libro": {
+      "type": "integer",
+      "description": "Libro del Registro Mercantil"
+    },
+    "propiedad_numero": {
+      "type": "integer",
+      "description": "Número de finca en el Registro de la Propiedad"
+    },
+    "propiedad_folio": {
+      "type": "integer",
+      "description": "Folio en el Registro de la Propiedad"
+    },
+    "propiedad_libro": {
+      "type": "integer",
+      "description": "Libro en el Registro de la Propiedad"
+    },
+    "propiedad_municipio": {
+      "type": "string",
+      "description": "Municipio donde está la propiedad"
+    },
+    "propiedad_departamento": {
+      "type": "string",
+      "description": "Departamento donde está la propiedad"
+    },
+    "propiedad_direccion": {
+      "type": "string",
+      "description": "Dirección específica de la propiedad"
+    },
+    "centro_comercial_nombre": {
+      "type": "string",
+      "description": "Nombre del centro comercial (ej: LA TORRE MASAGUA)"
+    },
+    "centro_comercial_locales": {
+      "type": "integer",
+      "description": "Número de locales en el centro comercial"
+    },
+    "centro_comercial_estacionamientos": {
+      "type": "integer",
+      "description": "Número de estacionamientos"
+    },
+    "centro_comercial_area_total": {
+      "type": "number",
+      "description": "Área total de construcción en metros cuadrados"
+    },
+    "local_area_m2": {
+      "type": "number",
+      "description": "Área del local en metros cuadrados (número)"
+    },
+    "local_area_texto": {
+      "type": "string",
+      "description": "Área del local escrita en palabras"
+    },
+    "fecha_entrega": {
+      "type": "string",
+      "description": "Fecha de entrega del local"
+    },
+    "plazo_maximo_entrega_meses": {
+      "type": "integer",
+      "description": "Plazo máximo de entrega en meses"
+    },
+    "plazo_adaptacion_meses": {
+      "type": "integer",
+      "description": "Período de adaptación en meses (número)"
+    },
+    "plazo_adaptacion_meses_texto": {
+      "type": "string",
+      "description": "Período de adaptación escrito en palabras"
+    },
+    "plazo_contrato_anos": {
+      "type": "integer",
+      "description": "Plazo del contrato en años (número)"
+    },
+    "plazo_contrato_anos_texto": {
+      "type": "string",
+      "description": "Plazo del contrato escrito en palabras"
+    },
+    "plazo_forzoso_anos": {
+      "type": "integer",
+      "description": "Años forzosos del contrato (número)"
+    },
+    "porcentaje_locales_funcionamiento": {
+      "type": "integer",
+      "description": "Porcentaje de locales que deben estar funcionando (número)"
+    },
+    "porcentaje_locales_funcionamiento_texto": {
+      "type": "string",
+      "description": "Porcentaje de locales escrito en palabras"
+    },
+    "renta_ano1_2_por_m2": {
+      "type": "number",
+      "description": "Renta por m² años 1-2 en USD (número)"
+    },
+    "renta_ano1_2_por_m2_texto": {
+      "type": "string",
+      "description": "Renta por m² años 1-2 escrita en palabras"
+    },
+    "renta_ano1_2_porcentaje": {
+      "type": "number",
+      "description": "Porcentaje sobre ventas años 1-2 (número)"
+    },
+    "renta_ano1_2_porcentaje_texto": {
+      "type": "string",
+      "description": "Porcentaje sobre ventas años 1-2 escrito en palabras"
+    },
+    "renta_ano3_4_por_m2": {
+      "type": "number",
+      "description": "Renta por m² años 3-4 en USD (número)"
+    },
+    "renta_ano3_4_por_m2_texto": {
+      "type": "string",
+      "description": "Renta por m² años 3-4 escrita en palabras"
+    },
+    "renta_ano3_4_porcentaje": {
+      "type": "number",
+      "description": "Porcentaje sobre ventas años 3-4 (número)"
+    },
+    "renta_ano3_4_porcentaje_texto": {
+      "type": "string",
+      "description": "Porcentaje sobre ventas años 3-4 escrito en palabras"
+    },
+    "incremento_inicio_ano": {
+      "type": "integer",
+      "description": "Año en que inicia el incremento de renta"
+    },
+    "incremento_indice": {
+      "type": "string",
+      "description": "Índice usado para incremento (ej: CPI de Guatemala)"
+    },
+    "incremento_fin_ano": {
+      "type": "integer",
+      "description": "Año en que termina el incremento"
+    },
+    "exclusividad_lista": {
+      "type": "string",
+      "description": "Lista de negocios prohibidos por exclusividad"
+    },
+    "subarrendamiento_porcentaje": {
+      "type": "integer",
+      "description": "Porcentaje máximo de subarrendamiento (número)"
+    },
+    "subarrendamiento_porcentaje_texto": {
+      "type": "string",
+      "description": "Porcentaje de subarrendamiento escrito en palabras"
+    },
+    "licencia_area_minima": {
+      "type": "number",
+      "description": "Área mínima para licencia en metros cuadrados"
+    }
+  },
+  "required": [
+    "fecha_documento",
+    "arrendador_nombre",
+    "arrendador_cui",
+    "arrendador_empresa",
+    "centro_comercial_nombre",
+    "local_area_m2",
+    "plazo_contrato_anos",
+    "renta_ano1_2_por_m2"
+  ]
+}

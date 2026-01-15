@@ -1,0 +1,20 @@
+{
+  "model": "llama32-3b",
+  "quality_score": 66.66666666666666,
+  "vs_gemini_delta": -33.33333333333334,
+  "vram_idle_mb": 11124,
+  "vram_peak_mb": 11122,
+  "throughput_tok_s": 43.88771418973633,
+  "avg_latency_ms": 6129.277975996956,
+  "tokens_in": 4843,
+  "tokens_out": 269,
+  "documents_tested": 1,
+  "fields_correct": 12,
+  "fields_total": 18,
+  "errors": [],
+  "timestamp": "2026-01-05T21:35:49.269671",
+  "injection_fill_rate": 31.48148148148148,
+  "injection_filled": 17,
+  "injection_total": 54,
+  "recommendation": "Not Recommended"
+}

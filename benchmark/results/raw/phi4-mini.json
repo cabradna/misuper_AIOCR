@@ -1,0 +1,5 @@
+{
+  "model": "phi4-mini",
+  "error": "vLLM server did not start within 120s",
+  "timestamp": "2026-01-06T12:59:19.396858"
+}

@@ -1,0 +1,20 @@
+{
+  "model": "qwen3-0.6b",
+  "quality_score": 44.44444444444444,
+  "vs_gemini_delta": -55.55555555555556,
+  "vram_idle_mb": 10912,
+  "vram_peak_mb": 10912,
+  "throughput_tok_s": 153.36009049293307,
+  "avg_latency_ms": 2464.7872780005855,
+  "tokens_in": 4905,
+  "tokens_out": 378,
+  "documents_tested": 1,
+  "fields_correct": 8,
+  "fields_total": 18,
+  "errors": [],
+  "timestamp": "2026-01-05T18:49:44.966730",
+  "injection_fill_rate": 33.33333333333333,
+  "injection_filled": 18,
+  "injection_total": 54,
+  "recommendation": "Not Recommended"
+}

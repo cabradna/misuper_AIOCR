@@ -1,0 +1,20 @@
+{
+  "model": "deepseek-r1-distill-1.5b",
+  "quality_score": 0.0,
+  "vs_gemini_delta": -100.0,
+  "vram_idle_mb": 10932,
+  "vram_peak_mb": 10933,
+  "throughput_tok_s": 110.90140395580073,
+  "avg_latency_ms": 18034.036799002934,
+  "tokens_in": 4881,
+  "tokens_out": 2000,
+  "documents_tested": 1,
+  "fields_correct": 0,
+  "fields_total": 18,
+  "errors": [],
+  "timestamp": "2026-01-05T19:54:22.527624",
+  "injection_fill_rate": 0,
+  "injection_filled": 0,
+  "injection_total": 0,
+  "recommendation": "Not Recommended"
+}

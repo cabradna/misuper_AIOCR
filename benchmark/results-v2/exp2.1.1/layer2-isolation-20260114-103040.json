@@ -1,0 +1,458 @@
+{
+  "experiment": "2.1.1",
+  "name": "Layer 2 Isolation Test",
+  "timestamp": "2026-01-14T10:30:40.088466",
+  "status": "success",
+  "error": null,
+  "latency_ms": 4744,
+  "metrics": {
+    "accuracy_pct": 41.9,
+    "correct_count": 13,
+    "scorable_count": 31,
+    "non_null_count": 21,
+    "total_fields": 43,
+    "coverage_pct": 48.8,
+    "cluster_count": 9
+  },
+  "correct_fields": [
+    "fecha_documento",
+    "arrendador_edad",
+    "arrendador_domicilio",
+    "propiedad_numero",
+    "propiedad_folio",
+    "propiedad_libro",
+    "propiedad_municipio",
+    "propiedad_departamento",
+    "local_area_m2",
+    "renta_ano1_2_porcentaje",
+    "renta_ano3_4_porcentaje",
+    "incremento_inicio_ano",
+    "incremento_fin_ano"
+  ],
+  "missed_fields": [
+    "notario_nombre",
+    "arrendador_nombre",
+    "arrendador_estado_civil",
+    "arrendador_nacionalidad",
+    "arrendador_profesion",
+    "arrendador_cui",
+    "arrendador_cargo",
+    "arrendador_empresa",
+    "centro_comercial_nombre",
+    "plazo_adaptacion_meses",
+    "plazo_contrato_anos",
+    "plazo_forzoso_anos",
+    "porcentaje_locales_funcionamiento",
+    "renta_ano1_2_por_m2",
+    "renta_ano3_4_por_m2",
+    "incremento_indice",
+    "exclusividad_lista",
+    "subarrendamiento_porcentaje"
+  ],
+  "field_results": [
+    {
+      "field": "fecha_documento",
+      "extracted": "diez de septiembre de dos mil veinticinco",
+      "ground_truth": "diez de septiembre de dos mil veinticinco",
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "notario_nombre",
+      "extracted": "Alejandro Arriola Taracena",
+      "ground_truth": "Andrés Melgar Guzmán",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_nombre",
+      "extracted": null,
+      "ground_truth": "Oscar Leonidas Cabrera Escalante",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_edad",
+      "extracted": 47,
+      "ground_truth": 47,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_estado_civil",
+      "extracted": null,
+      "ground_truth": "casado",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_nacionalidad",
+      "extracted": null,
+      "ground_truth": "guatemalteco",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_profesion",
+      "extracted": null,
+      "ground_truth": "comerciante",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_domicilio",
+      "extracted": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+      "ground_truth": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_cui",
+      "extracted": null,
+      "ground_truth": "1985 52025 0922",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_cargo",
+      "extracted": null,
+      "ground_truth": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "arrendador_empresa",
+      "extracted": null,
+      "ground_truth": "INMOBILIARIA MATER TERRA",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "notario_acta_fecha",
+      "extracted": "10 de septiembre de 2025",
+      "ground_truth": null,
+      "is_correct": false,
+      "is_scorable": false
+    },
+    {
+      "field": "notario_acta_nombre",
+      "extracted": "Notario DOY FE",
+      "ground_truth": null,
+      "is_correct": false,
+      "is_scorable": false
+    },
+    {
+      "field": "registro_mercantil_numero",
+      "extracted": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "is_scorable": false
+    },
+    {
+      "field": "registro_mercantil_folio",
+      "extracted": 35,
+      "ground_truth": null,
+      "is_correct": false,
+      "is_scorable": false
+    },
+    {
+      "field": "registro_mercantil_libro",
+      "extracted": 41,
+      "ground_truth": null,
+      "is_correct": false,
+      "is_scorable": false
+    },
+    {
+      "field": "propiedad_numero",
+      "extracted": 3636,
+      "ground_truth": 3636,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "propiedad_folio",
+      "extracted": 35,
+      "ground_truth": 35,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "propiedad_libro",
+      "extracted": 41,
+      "ground_truth": 41,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "propiedad_municipio",
+      "extracted": "Escuintla",
+      "ground_truth": "Escuintla",
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "propiedad_departamento",
+      "extracted": "Escuintla",
+      "ground_truth": "Escuintla",
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "propiedad_direccion",
+      "extracted": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "is_scorable": false
+    },
+    {
+      "field": "centro_comercial_nombre",
+      "extracted": null,
+      "ground_truth": "LA TORRE MASAGUA",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "centro_comercial_locales",
+      "extracted": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "is_scorable": false
+    },
+    {
+      "field": "centro_comercial_estacionamientos",
+      "extracted": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "is_scorable": false
+    },
+    {
+      "field": "centro_comercial_area_total",
+      "extracted": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "is_scorable": false
+    },
+    {
+      "field": "local_area_m2",
+      "extracted": 1500,
+      "ground_truth": 1500.0,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "fecha_entrega",
+      "extracted": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "is_scorable": false
+    },
+    {
+      "field": "plazo_maximo_entrega_meses",
+      "extracted": 3,
+      "ground_truth": null,
+      "is_correct": false,
+      "is_scorable": false
+    },
+    {
+      "field": "plazo_adaptacion_meses",
+      "extracted": null,
+      "ground_truth": 4,
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "plazo_contrato_anos",
+      "extracted": null,
+      "ground_truth": 30,
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "plazo_forzoso_anos",
+      "extracted": 0,
+      "ground_truth": 5,
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "porcentaje_locales_funcionamiento",
+      "extracted": null,
+      "ground_truth": 70,
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "renta_ano1_2_por_m2",
+      "extracted": null,
+      "ground_truth": 5.0,
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "renta_ano1_2_porcentaje",
+      "extracted": 2.5,
+      "ground_truth": 2.5,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "renta_ano3_4_por_m2",
+      "extracted": null,
+      "ground_truth": 5.5,
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "renta_ano3_4_porcentaje",
+      "extracted": 2.5,
+      "ground_truth": 2.5,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "incremento_inicio_ano",
+      "extracted": 5,
+      "ground_truth": 5,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "incremento_indice",
+      "extracted": "Consumer Price Index (CPI) de Guatemala",
+      "ground_truth": "\"Consumer Price Index\" (CPI) de Guatemala",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "incremento_fin_ano",
+      "extracted": 15,
+      "ground_truth": 15,
+      "is_correct": true,
+      "is_scorable": true
+    },
+    {
+      "field": "exclusividad_lista",
+      "extracted": null,
+      "ground_truth": "Panaderías, carnicerías, Dely, abarrotes importados o de cualquier tipo, Frutas y Verduras y licorerías",
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "subarrendamiento_porcentaje",
+      "extracted": null,
+      "ground_truth": 20,
+      "is_correct": false,
+      "is_scorable": true
+    },
+    {
+      "field": "licencia_area_minima",
+      "extracted": null,
+      "ground_truth": null,
+      "is_correct": true,
+      "is_scorable": false
+    }
+  ],
+  "passage_clusters": [
+    {
+      "fields": [
+        "arrendador_edad",
+        "arrendador_domicilio",
+        "fecha_documento",
+        "registro_mercantil_numero"
+      ],
+      "center": 375,
+      "passage_length": 775,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "plazo_maximo_entrega_meses",
+        "plazo_adaptacion_meses",
+        "arrendador_cui",
+        "registro_mercantil_folio",
+        "registro_mercantil_libro",
+        "propiedad_numero",
+        "propiedad_folio",
+        "propiedad_libro",
+        "propiedad_municipio",
+        "propiedad_departamento",
+        "propiedad_direccion",
+        "renta_ano1_2_por_m2",
+        "renta_ano3_4_por_m2",
+        "local_area_m2"
+      ],
+      "center": 1769,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "incremento_inicio_ano",
+        "incremento_indice",
+        "incremento_fin_ano",
+        "renta_ano1_2_porcentaje",
+        "renta_ano3_4_porcentaje",
+        "plazo_forzoso_anos"
+      ],
+      "center": 3257,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "centro_comercial_nombre",
+        "centro_comercial_locales",
+        "centro_comercial_estacionamientos",
+        "centro_comercial_area_total",
+        "porcentaje_locales_funcionamiento",
+        "fecha_entrega"
+      ],
+      "center": 4540,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "exclusividad_lista"
+      ],
+      "center": 7638,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "licencia_area_minima"
+      ],
+      "center": 8705,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "subarrendamiento_porcentaje",
+        "arrendador_empresa"
+      ],
+      "center": 10040,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "plazo_contrato_anos"
+      ],
+      "center": 11117,
+      "passage_length": 800,
+      "extraction_success": true
+    },
+    {
+      "fields": [
+        "notario_nombre",
+        "notario_acta_fecha",
+        "notario_acta_nombre"
+      ],
+      "center": 12257,
+      "passage_length": 800,
+      "extraction_success": true
+    }
+  ]
+}

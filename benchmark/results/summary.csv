@@ -1,0 +1,9 @@
+rank,model,extraction_score,injection_fill_rate,vs_gemini,vram_peak_mb,throughput_tok_s,latency_ms,recommendation
+1,llama32-3b,66.7,31.5,-33.3,11122,43.9,6129,Not Recommended
+2,qwen3-4b,66.7,29.6,-33.3,10982,51.5,5900,Not Recommended
+3,qwen3-1.7b,61.1,33.3,-38.9,10962,93.5,3530,Not Recommended
+4,qwen3-8b,61.1,29.6,-38.9,11410,9.8,31546,Not Recommended
+5,qwen3-0.6b,44.4,33.3,-55.6,10912,153.4,2465,Not Recommended
+6,deepseek-r1-distill-1.5b,0.0,0.0,-100.0,10933,110.9,18034,Not Recommended
+7,llama32-1b,0.0,0.0,-100.0,10948,130.6,15308,Not Recommended
+8,smollm2-1.7b,0.0,0.0,-100.0,10741,0.0,428,Not Recommended

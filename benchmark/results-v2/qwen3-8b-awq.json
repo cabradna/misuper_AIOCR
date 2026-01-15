@@ -1,0 +1,23 @@
+{
+  "model": "qwen3-8b-awq",
+  "backend": "vllm",
+  "timestamp": "2026-01-06T18:58:05.841907",
+  "status": "parse_error",
+  "metrics": {
+    "fields_correct": 0,
+    "fields_total": 36,
+    "accuracy_pct": 0,
+    "fields_extracted": 0,
+    "hallucinations": 0,
+    "latency_ms": 15561,
+    "tokens_in": 5310,
+    "tokens_out": 834
+  },
+  "gpu": {
+    "vram_before_mb": 11125,
+    "vram_after_mb": 11126
+  },
+  "error": "JSON parse error: Unterminated string starting at: line 52 column 25 (char 2235)",
+  "extraction_result": null,
+  "field_details": {}
+}

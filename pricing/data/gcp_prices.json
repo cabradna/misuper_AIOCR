@@ -1,0 +1,30 @@
+{
+  "version": "2026-01-05",
+  "source": "https://cloud.google.com/run/pricing",
+  "currency": "USD",
+  "cloud_run": {
+    "vcpu_per_second": 0.00002400,
+    "gib_per_second": 0.00000250,
+    "requests_per_million": 0.40,
+    "notes": "Charged per 100ms, rounded up"
+  },
+  "free_tier": {
+    "vcpu_seconds_per_month": 180000,
+    "gib_seconds_per_month": 360000,
+    "requests_per_month": 2000000,
+    "notes": "~50 hours of compute/month free"
+  },
+  "cloud_storage": {
+    "standard_per_gb_month": 0.020,
+    "nearline_per_gb_month": 0.010,
+    "coldline_per_gb_month": 0.004,
+    "archive_per_gb_month": 0.0012,
+    "notes": "Standard for active documents; archive for long-term"
+  },
+  "networking": {
+    "egress_per_gb_same_region": 0.00,
+    "egress_per_gb_cross_region": 0.01,
+    "egress_per_gb_internet": 0.12,
+    "notes": "Internet egress is the main cost driver"
+  }
+}

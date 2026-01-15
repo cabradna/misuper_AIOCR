@@ -1,0 +1,24 @@
+{
+  "source_file": "LOI LT MASAGUA.pdf",
+  "document_type": "Carta de Intención para contrato de arrendamiento comercial",
+  "fields": {
+    "fecha_documento": "diez de septiembre de dos mil veinticinco",
+    "arrendador_nombre": "Oscar Leonidas Cabrera Escalante",
+    "arrendador_edad": "47",
+    "arrendador_estado_civil": "casado",
+    "arrendador_nacionalidad": "guatemalteco",
+    "arrendador_profesion": "comerciante",
+    "arrendador_domicilio": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+    "arrendador_cui": "1985 52025 0922",
+    "arrendador_cargo": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+    "arrendador_empresa": "INMOBILIARIA MATER TERRA",
+    "centro_comercial_nombre": "LA TORRE MASAGUA",
+    "centro_comercial_locales": "70",
+    "centro_comercial_estacionamientos": "150",
+    "local_area_m2": "1500",
+    "plazo_contrato_anos": "30",
+    "plazo_forzoso_anos": "5",
+    "renta_ano1_2_por_m2": "5.0",
+    "porcentaje_locales_funcionamiento": "70"
+  }
+}
