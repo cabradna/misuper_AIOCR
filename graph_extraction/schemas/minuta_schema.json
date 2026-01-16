@@ -47,7 +47,7 @@
     },
     "arrendador_empresa": {
       "type": "string",
-      "description": "Nombre de la empresa ARRENDADORA (dueña del inmueble), sin incluir tipo de sociedad. NO la arrendataria."
+      "description": "Nombre de la empresa ARRENDADORA (dueña del inmueble). NO la arrendataria."
     },
     "notario_acta_fecha": {
       "type": "string",

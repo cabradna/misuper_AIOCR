@@ -1,0 +1,164 @@
+<think>
+Okay, let's tackle this query. The user wants me to extract specific fields from the provided document. First, I need to go through each field listed in the instructions and check if they're present in the document.
+
+Starting with the fecha_documento. The document mentions "hoy diez de septiembre de dos mil veinticinco" which is "diez de septiembre de dos mil veinticinco". So that's the date in the required format.
+
+Next, notario_nombre. The notario's name is mentioned in the "Razón de Autenticidad" section. The notario is Andrés Melgar Guzmán, and his CUI is 1985 52025 0922. But the field is the name, so I should extract "Andrés Melgar Guzmán".
+
+Then, arrendador_nombre. The arrendador is Oscar Leonidas Cabrera Escalante. His full name is given as "Oscar Leonidas Cabrera Escalante".
+
+arrendador_edad is 47, which is straightforward. arrendador_edad_texto would be "cuarenta y siete".
+
+arrendador_estado_civil is "casado". The document says "casado" under his details.
+
+arrendador_nacionalidad is "guatemalteco".
+
+arrendador_profesion is "comerciante".
+
+arrendador_domicilio is "Municipio de Costa Cuca, departamento de Quetzaltenango".
+
+arrendador_cui is "1985 52025 0922" in numeric format.
+
+arrendador_cui_texto is "1985 52025 0922" written out, but the document says "1985 52025 0922" so maybe it's the same. Wait, the user wants the CUI in numeric format, so the field is "1985 52025 0922".
+
+arrendador_cargo is "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL".
+
+arrendador_empresa is "INMOBILIARIA MATER TERRA, SOCIEDAD ANONIMA".
+
+notario_acta_fecha is not present in the document. The notario's acta date isn't mentioned.
+
+notario_acta_nombre is "Andrés Melgar Guzmán" again.
+
+registro_mercantil_numero is not present. The document mentions the number 3636, but that's the property number, not the registry number. So null.
+
+registro_mercantil_folio is 35.
+
+registro_mercantil_libro is 41.
+
+propiedad_numero is 3636.
+
+propiedad_folio is 35.
+
+propiedad_libro is 41.
+
+propiedad_municipio is "Escuintla".
+
+propiedad_departamento is "departamento de Escuintla" but the document says "Escuintla" as the municipality, so maybe "Escuintla" is the department? Wait, the document says "ubicado en Escuintla inscrito en el Registro General de la Propiedad bajo el número tres mil seiscientos treinta y seis (3636), folio treinta y cinco (35), del libro cuarenta y uno (41) de Escuintla". So the department is "Escuintla" as the municipality. But the field is "propiedad_departamento", so maybe "Escuintla" is the department. But the user might expect "Escuintla" as the department. However, the document says "Escuintla" as the municipality, so the department is "Escuintla" as well. But the user might have a specific format. Wait, the document says "ubicado en Escuintla inscrito en el Registro General de la Propiedad bajo el número tres mil seiscientos treinta y seis (3636), folio treinta y cinco (35), del libro cuarenta y uno (41) de Escuintla". So the department is "Escuintla" as the municipality. But the field is "propiedad_departamento", so maybe it's "Escuintla".
+
+centro_comercial_nombre is "LA TORRE MASAGUA".
+
+centro_comercial_locales is 4 (from "cuatro (4) meses de gracia").
+
+centro_comercial_estacionamientos is 0 (no mention).
+
+centro_comercial_area_total is 1500.00 (from "un área aproximada de mil quinientos metros cuadrados (1,500.00mt2)".
+
+local_area_m2 is 1500.00.
+
+local_area_texto is "mil quinientos metros cuadrados".
+
+fecha_entrega is not present in the document. The document mentions "cuatro (4) meses de gracia" but not the delivery date.
+
+plazo_maximo_entrega_meses is 0 (no mention).
+
+plazo_adaptacion_meses is 0 (no mention).
+
+plazo_contrato_anos is 30 (from "plazo de contrato de treinta (30) años").
+
+plazo_contrato_anos_texto is "treinta años".
+
+plazo_forzoso_anos is 5 (from "los primeros cinco (5) años serán forzosos").
+
+porcentaje_locales_funcionamiento is 70 (from "70% de los locales (sin contar este local) y áreas y servicios comunes no se encuentren en funcionamiento").
+
+porcentaje_locales_funcionamiento_texto is "setenta y por ciento".
+
+renta_ano1_2_por_m2 is 5.00 (from "Renta mensual de US$ 5.00 por m² + IVA o 2.50% sobre ventas + IVA, lo que sea más alto en corte mensual").
+
+renta_ano1_2_por_m2_texto is "cinco dólares estadounidenses por m²".
+
+renta_ano1_2_porcentaje is 2.50 (from "2.50% sobre ventas + IVA").
+
+renta_ano1_2_porcentaje_texto is "dos y medio por ciento sobre ventas".
+
+renta_ano3_4_por_m2 is 5.50 (from "Renta mensual de US$ 5.50 por m² + IVA o 2.50% sobre ventas + IVA, lo que sea más alto en corte mensual").
+
+renta_ano3_4_por_m2_texto is "cinco y medio dólares estadounidenses por m²".
+
+renta_ano3_4_porcentaje is 2.50 (same as above).
+
+renta_ano3_4_porcentaje_texto is "dos y medio por ciento sobre ventas".
+
+incremento_inicio_ano is 5 (from "a partir del año 5").
+
+incremento_indice is "CPI de Guatemala".
+
+incremento_fin_ano is 15 (from "el año 15").
+
+exclusividad_lista is empty (no mention).
+
+subarrendamiento_porcentaje is 20 (from "hasta un máximo del 20% del área de venta").
+
+subarrendamiento_porcentaje_texto is "veinti por ciento".
+
+licencia_area_minima is 150 (from "150mt3" in the energy section, but the field is "licencia_area_minima" which is in meters squared. The document says "150mt3" which is 150 cubic meters, but the field is area in m². Wait, the user's field is "licencia_area_minima" as number. The document mentions "150mt3" in the energy section, but that's volume. The user's field is area, so maybe it's 1500 m²? Wait, the document says "150mt3" in the energy section, but the field is "licencia_area_minima" which is area. So maybe there's a mistake here. But the user's instruction says to extract the values exactly as in the document. The document doesn't mention a license area minimum, so it's null.
+
+So putting it all together, the JSON should have all the fields with the extracted values, and others as null where not present.
+</think>
+
+{
+  "fecha_documento": "diez de septiembre de dos mil veinticinco",
+  "notario_nombre": "Andrés Melgar Guzmán",
+  "arrendador_nombre": "Oscar Leonidas Cabrera Escalante",
+  "arrendador_edad": 47,
+  "arrendador_edad_texto": "cuarenta y siete",
+  "arrendador_estado_civil": "casado",
+  "arrendador_nacionalidad": "guatemalteco",
+  "arrendador_profesion": "comerciante",
+  "arrendador_domicilio": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+  "arrendador_cui": "1985 52025 0922",
+  "arrendador_cui_texto": "1985 52025 0922",
+  "arrendador_cargo": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+  "arrendador_empresa": "INMOBILIARIA MATER TERRA, SOCIEDAD ANONIMA",
+  "notario_acta_fecha": null,
+  "notario_acta_nombre": "Andrés Melgar Guzmán",
+  "registro_mercantil_numero": null,
+  "registro_mercantil_folio": 35,
+  "registro_mercantil_libro": 41,
+  "propiedad_numero": 3636,
+  "propiedad_folio": 35,
+  "propiedad_libro": 41,
+  "propiedad_municipio": "Escuintla",
+  "propiedad_departamento": "Escuintla",
+  "propiedad_direccion": null,
+  "centro_comercial_nombre": "LA TORRE MASAGUA",
+  "centro_comercial_locales": 4,
+  "centro_comercial_estacionamientos": 0,
+  "centro_comercial_area_total": 1500.00,
+  "local_area_m2": 1500.00,
+  "local_area_texto": "mil quinientos metros cuadrados",
+  "fecha_entrega": null,
+  "plazo_maximo_entrega_meses": 0,
+  "plazo_adaptacion_meses": 0,
+  "plazo_adaptacion_meses_texto": null,
+  "plazo_contrato_anos": 30,
+  "plazo_contrato_anos_texto": "treinta años",
+  "plazo_forzoso_anos": 5,
+  "porcentaje_locales_funcionamiento": 70,
+  "porcentaje_locales_funcionamiento_texto": "setenta y por ciento",
+  "renta_ano1_2_por_m2": 5.00,
+  "renta_ano1_2_por_m2_texto": "cinco dólares estadounidenses por m²",
+  "renta_ano1_2_porcentaje": 2.50,
+  "renta_ano1_2_porcentaje_texto": "dos y medio por ciento sobre ventas",
+  "renta_ano3_4_por_m2": 5.50,
+  "renta_ano3_4_por_m2_texto": "cinco y medio dólares estadounidenses por m²",
+  "renta_ano3_4_porcentaje": 2.50,
+  "renta_ano3_4_porcentaje_texto": "dos y medio por ciento sobre ventas",
+  "incremento_inicio_ano": 5,
+  "incremento_indice": "CPI de Guatemala",
+  "incremento_fin_ano": 15,
+  "exclusividad_lista": [],
+  "subarrendamiento_porcentaje": 20,
+  "subarrendamiento_porcentaje_texto": "veinti por ciento",
+  "licencia_area_minima": null
+}

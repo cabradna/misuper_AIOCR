@@ -1,0 +1,166 @@
+<think>
+Okay, let's tackle this query. The user wants me to extract specific fields from the given document. First, I need to go through each field and check if the information is present in the document.
+
+Starting with the fecha_documento. The document mentions "hoy diez de septiembre de dos mil veinticinco" which is "diez de septiembre de dos mil veinticinco". So that's the date in the required format.
+
+Next, notario_nombre. The document has the notario's names in the RAZÓN DE AUTENTICIDAD section. The notarios are Alejandro Arriola Taracena, Rodrigo de Miguel Martin, and Oscar Leonidas Cabrera Escalante. The first one is Alejandro Arriola Taracena, so that's the notario_nombre.
+
+arrendador_nombre is the name of the landlord. The document states "a) Oscar Leonidas Cabrera Escalante" and "b) Alejandro Arriola Taracena" as the parties. The arrendador_nombre would be Oscar Leonidas Cabrera Escalante since he's the one making the agreement.
+
+arrendador_edad is 47 years old, as mentioned in the document. The age is "cuarenta y siete" which is 47.
+
+arrendador_estado_civil is "casado" as per the document.
+
+arrendador_nacionalidad is "guatemalteco" as stated.
+
+arrendador_profesion is "comerciante" for Oscar Leonidas Cabrera Escalante.
+
+arrendador_domicilio is "Municipio de Costa Cuca, departamento de Quetzaltenango" for Oscar Leonidas Cabrera Escalante.
+
+arrendador_cui is "1985 52025 0922" as per the document.
+
+arrendador_cui_texto is "1985 52025 0922" written out, but the document says "Documento Personal de Identificación con código único de identificación un mil novecientos ochenta y cinco cincuenta y dos mil veinticinco cero novecientos veintidós (1985 52025 0922)" so the text is the same as the number.
+
+arrendador_cargo is "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL" for Oscar Leonidas Cabrera Escalante.
+
+arrendador_empresa is "INMOBILIARIA MATER TERRA, SOCIEDAD ANONIMA" as per the document.
+
+notario_acta_fecha is not present in the document, so null.
+
+notario_acta_nombre is the same as the notario_nombre, which is Alejandro Arriola Taracena.
+
+registro_mercantil_numero is not mentioned, so null.
+
+registro_mercantil_folio is null.
+
+registro_mercantil_libro is null.
+
+propiedad_numero is null.
+
+propiedad_folio is null.
+
+propiedad_libro is null.
+
+propiedad_municipio is "Escuintla" as per the document.
+
+propiedad_departamento is "departamento de Quetzaltenango" but the document says "Escuintla inscrito en el Registro General de la Propiedad bajo el número tres mil seiscientos treinta y seis (3636)", so the department is Quetzaltenango.
+
+propiedad_direccion is "el primer nivel" but the document says "ubicado en el primer nivel" so the direction is "el primer nivel".
+
+centro_comercial_nombre is "LA TORRE MASAGUA" as per the document.
+
+centro_comercial_locales is 1,500.00mt2 but the document says "área aproximada de mil quinientos metros cuadrados (1,500.00mt2)" so the number is 1,500.
+
+centro_comercial_estacionamientos is 0 as per the document.
+
+centro_comercial_area_total is 1,500.00mt2, but the document says "área aproximada de mil quinientos metros cuadrados (1,500.00mt2)" so the number is 1,500.
+
+local_area_m2 is 1,500.00mt2, same as above.
+
+fecha_entrega is not present, so null.
+
+plazo_maximo_entrega_meses is 3 (3 meses) as per the document.
+
+plazo_adaptacion_meses is 4 (4 meses) as per the document.
+
+plazo_adaptacion_meses_texto is "cuatro meses" as per the document.
+
+plazo_contrato_anos is 30 (30 años) as per the document.
+
+plazo_contrato_anos_texto is "treinta años" as per the document.
+
+plazo_forzoso_anos is 5 (5 años) as per the document.
+
+porcentaje_locales_funcionamiento is 70% as per the document.
+
+porcentaje_locales_funcionamiento_texto is "setenta y por ciento" as per the document.
+
+renta_ano1_2_por_m2 is 5.00 USD as per the document.
+
+renta_ano1_2_por_m2_texto is "cinco dólares estadounidenses" as per the document.
+
+renta_ano1_2_porcentaje is 2.50% as per the document.
+
+renta_ano1_2_porcentaje_texto is "dos y medio por ciento" as per the document.
+
+renta_ano3_4_por_m2 is 5.50 USD as per the document.
+
+renta_ano3_4_por_m2_texto is "cinco y medio dólares estadounidenses" as per the document.
+
+renta_ano3_4_porcentaje is 2.50% as per the document.
+
+renta_ano3_4_porcentaje_texto is "dos y medio por ciento" as per the document.
+
+incremento_inicio_ano is 5 as per the document.
+
+incremento_indice is "CPI de Guatemala" as per the document.
+
+incremento_fin_ano is 15 as per the document.
+
+exclusividad_lista is "Lista de negocios prohibidos por exclusividad" as per the document.
+
+subarrendamiento_porcentaje is 20% as per the document.
+
+subarrendamiento_porcentaje_texto is "veinti por ciento" as per the document.
+
+licencia_area_minima is 1,500.00mt2 as per the document.
+
+Now, I need to structure this into a JSON object with the specified fields, ensuring all required fields are present and the values are correctly extracted.
+</think>
+
+{
+  "fecha_documento": "diez de septiembre de dos mil veinticinco",
+  "notario_nombre": "Alejandro Arriola Taracena",
+  "arrendador_nombre": "Oscar Leonidas Cabrera Escalante",
+  "arrendador_edad": 47,
+  "arrendador_edad_texto": "cuarenta y siete",
+  "arrendador_estado_civil": "casado",
+  "arrendador_nacionalidad": "guatemalteco",
+  "arrendador_profesion": "comerciante",
+  "arrendador_domicilio": "Municipio de Costa Cuca, departamento de Quetzaltenango",
+  "arrendador_cui": "1985 52025 0922",
+  "arrendador_cui_texto": "1985 52025 0922",
+  "arrendador_cargo": "ADMINISTRADOR ÚNICO Y REPRESENTANTE LEGAL",
+  "arrendador_empresa": "INMOBILIARIA MATER TERRA, SOCIEDAD ANONIMA",
+  "notario_acta_fecha": null,
+  "notario_acta_nombre": "Alejandro Arriola Taracena",
+  "registro_mercantil_numero": null,
+  "registro_mercantil_folio": null,
+  "registro_mercantil_libro": null,
+  "propiedad_numero": null,
+  "propiedad_folio": null,
+  "propiedad_libro": null,
+  "propiedad_municipio": "Escuintla",
+  "propiedad_departamento": "Quetzaltenango",
+  "propiedad_direccion": "el primer nivel",
+  "centro_comercial_nombre": "LA TORRE MASAGUA",
+  "centro_comercial_locales": 1500,
+  "centro_comercial_estacionamientos": 0,
+  "centro_comercial_area_total": 1500,
+  "local_area_m2": 1500,
+  "local_area_texto": "mil quinientos metros cuadrados",
+  "fecha_entrega": null,
+  "plazo_maximo_entrega_meses": 3,
+  "plazo_adaptacion_meses": 4,
+  "plazo_adaptacion_meses_texto": "cuatro meses",
+  "plazo_contrato_anos": 30,
+  "plazo_contrato_anos_texto": "treinta años",
+  "plazo_forzoso_anos": 5,
+  "porcentaje_locales_funcionamiento": 70,
+  "porcentaje_locales_funcionamiento_texto": "setenta y por ciento",
+  "renta_ano1_2_por_m2": 5.00,
+  "renta_ano1_2_por_m2_texto": "cinco dólares estadounidenses",
+  "renta_ano1_2_porcentaje": 2.50,
+  "renta_ano1_2_porcentaje_texto": "dos y medio por ciento",
+  "renta_ano3_4_por_m2": 5.50,
+  "renta_ano3_4_por_m2_texto": "cinco y medio dólares estadounidenses",
+  "renta_ano3_4_porcentaje": 2.50,
+  "renta_ano3_4_porcentaje_texto": "dos y medio por ciento",
+  "incremento_inicio_ano": 5,
+  "incremento_indice": "CPI de Guatemala",
+  "incremento_fin_ano": 15,
+  "exclusividad_lista": "Lista de negocios prohibidos por exclusividad",
+  "subarrendamiento_porcentaje": 20,
+  "subarrendamiento_porcentaje_texto": "veinti por ciento",
+  "licencia_area_minima": 1500
+}

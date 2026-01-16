@@ -10,7 +10,7 @@
     },
     "notario_nombre": {
       "type": "string",
-      "description": "Nombre del notario que autoriza el contrato"
+      "description": "Nombre del notario, el profesional del derecho que da fe pública y autoriza el documento, identificado típicamente con el título 'Notario' y su número de colegiado"
     },
     "arrendador_nombre": {
       "type": "string",
@@ -78,15 +78,15 @@
     },
     "propiedad_numero": {
       "type": "integer",
-      "description": "Número de finca en el Registro de la Propiedad"
+      "description": "Número de finca, el identificador único asignado a cada propiedad inscrita en el Registro de la Propiedad"
     },
     "propiedad_folio": {
       "type": "integer",
-      "description": "Folio en el Registro de la Propiedad"
+      "description": "Folio, el número de página dentro del libro registral donde está inscrita la finca en el Registro de la Propiedad"
     },
     "propiedad_libro": {
       "type": "integer",
-      "description": "Libro en el Registro de la Propiedad"
+      "description": "El número del libro o tomo del Registro de la Propiedad donde consta la inscripción de la finca"
     },
     "propiedad_municipio": {
       "type": "string",
@@ -94,7 +94,7 @@
     },
     "propiedad_departamento": {
       "type": "string",
-      "description": "Departamento donde está la propiedad"
+      "description": "Departamento donde está registrada la finca o inmueble objeto del contrato, según la inscripción en el Registro de la Propiedad"
     },
     "propiedad_direccion": {
       "type": "string",
@@ -205,7 +205,8 @@
       "description": "Año en que termina el incremento"
     },
     "exclusividad_lista": {
-      "type": "string",
+      "type": "array",
+      "items": { "type": "string" },
       "description": "Lista de negocios prohibidos por exclusividad"
     },
     "subarrendamiento_porcentaje": {
